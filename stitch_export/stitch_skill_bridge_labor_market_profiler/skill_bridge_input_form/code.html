@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SKILL-Bridge - Build Your Skill Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "background": "#f8f9ff",
+                    "inverse-surface": "#213145",
+                    "surface-container-highest": "#d3e4fe",
+                    "on-tertiary": "#ffffff",
+                    "primary-container": "#131b2e",
+                    "on-primary": "#ffffff",
+                    "on-surface": "#0b1c30",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#dae2fd",
+                    "on-surface-variant": "#45464d",
+                    "on-secondary-fixed": "#001e2f",
+                    "secondary-fixed-dim": "#89ceff",
+                    "surface-dim": "#cbdbf5",
+                    "surface-tint": "#565e74",
+                    "on-tertiary-fixed-variant": "#005048",
+                    "surface-container-low": "#eff4ff",
+                    "on-background": "#0b1c30",
+                    "on-secondary": "#ffffff",
+                    "surface-container": "#e5eeff",
+                    "tertiary-fixed-dim": "#4fdbc8",
+                    "inverse-primary": "#bec6e0",
+                    "error": "#ba1a1a",
+                    "surface-container-high": "#dce9ff",
+                    "surface-variant": "#d3e4fe",
+                    "outline-variant": "#c6c6cd",
+                    "on-primary-container": "#7c839b",
+                    "primary": "#000000",
+                    "tertiary-container": "#00201c",
+                    "inverse-on-surface": "#eaf1ff",
+                    "secondary": "#006591",
+                    "surface": "#f8f9ff",
+                    "secondary-fixed": "#c9e6ff",
+                    "on-secondary-fixed-variant": "#004c6e",
+                    "on-secondary-container": "#004666",
+                    "error-container": "#ffdad6",
+                    "on-tertiary-fixed": "#00201c",
+                    "outline": "#76777d",
+                    "on-tertiary-container": "#009485",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-primary-fixed": "#131b2e",
+                    "surface-bright": "#f8f9ff",
+                    "secondary-container": "#39b8fd",
+                    "tertiary": "#000000",
+                    "tertiary-fixed": "#71f8e4",
+                    "on-primary-fixed-variant": "#3f465c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "sm": "8px",
+                    "unit": "4px",
+                    "xs": "4px",
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "margin-desktop": "32px",
+                    "md": "16px",
+                    "xl": "32px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Inter", "sans-serif"],
+                    "display-lg": ["Inter", "sans-serif"],
+                    "label-md": ["Inter", "sans-serif"],
+                    "label-sm": ["Inter", "sans-serif"],
+                    "headline-md": ["Inter", "sans-serif"],
+                    "body-lg": ["Inter", "sans-serif"],
+                    "headline-lg": ["Inter", "sans-serif"],
+                    "body-sm": ["Inter", "sans-serif"],
+                    "body-md": ["Inter", "sans-serif"],
+                    "headline-lg-mobile": ["Inter", "sans-serif"]
+            },
+            "fontSize": {
+                    "headline-sm": ["20px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-sans min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant full-width top-0 z-50">
+<div class="flex justify-between items-center h-16 px-margin-desktop max-w-container-max mx-auto w-full">
+<div class="flex items-center gap-gutter">
+<span class="font-headline-md text-headline-md font-bold text-primary">SKILL-Bridge</span>
+<nav class="hidden md:flex gap-md">
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer active:opacity-70 pb-1" href="#">Help</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-primary transition-colors cursor-pointer active:opacity-70 pb-1" href="#">Documentation</a>
+</nav>
+</div>
+<div class="flex items-center gap-md">
+<button class="flex items-center gap-xs text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:opacity-70">
+<span class="font-label-md text-label-md">Language</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="language">language</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:opacity-70 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]" data-icon="help">help</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-variant overflow-hidden border border-outline-variant ml-sm">
+<img alt="User profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGZGuMSHeMIObwXPTFP4444OKc8T8NgBUCYrbX2UHySNNjgjMf9HyMnjtxz813r1miL4GVuqgoXf6jqkYvFc7S1t6ld_UXK3j4iRWpidHL9AFhxwjum3PAEO9knMKBgCrdf9vkmInw3uVR6-TElAJ2DYfNBPJ0yKdW4637ZI5Iuv2hPPcJpUfBdIxWj_JDsyFOad-RW1BmVpGWebhCldmfc57j1vEahoa4TsxJ7OJADO3cUImhtS-Snw"/>
+</div>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow flex items-stretch justify-center p-margin-mobile md:p-margin-desktop max-w-container-max mx-auto w-full gap-gutter">
+<!-- Form Section (Left) -->
+<div class="flex-1 flex flex-col max-w-2xl">
+<div class="mb-lg">
+<h1 class="font-display-lg text-display-lg text-primary mb-sm">Build Your Skill Profile</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Analyze texts to extract, structure, and verify core competencies using our AI engine.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant p-lg flex flex-col gap-lg shadow-sm">
+<!-- Presets -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant mb-sm uppercase tracking-wider">Quick Start Presets</label>
+<div class="flex flex-wrap gap-sm">
+<button class="px-md py-xs rounded-full border border-outline-variant font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-secondary focus:outline-none">Student</button>
+<button class="px-md py-xs rounded-full border border-outline-variant font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-secondary focus:outline-none">Recruiter</button>
+<button class="px-md py-xs rounded-full border border-outline-variant font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-secondary focus:outline-none">Teacher</button>
+<button class="px-md py-xs rounded-full border border-outline-variant font-label-md text-label-md text-on-surface-variant hover:bg-surface-variant hover:text-primary transition-colors focus:ring-2 focus:ring-secondary focus:outline-none">Career Changer</button>
+</div>
+</div>
+<!-- Input Type (Segmented Control) -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs">Analysis Target</label>
+<div class="flex p-xs bg-surface-container rounded-lg border border-outline-variant">
+<button class="flex-1 py-sm px-md rounded bg-surface-container-lowest shadow-sm font-label-md text-label-md text-primary focus:outline-none">Career Goal</button>
+<button class="flex-1 py-sm px-md rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors focus:outline-none">Job Posting</button>
+<button class="flex-1 py-sm px-md rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors focus:outline-none hidden sm:block">Degree</button>
+<button class="flex-1 py-sm px-md rounded font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors focus:outline-none hidden sm:block">Course</button>
+</div>
+</div>
+<!-- Row: Language & Detail Level -->
+<div class="flex flex-col sm:flex-row gap-md">
+<div class="flex-1">
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="language-select">Source Language</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md rounded-lg pl-md pr-xl py-sm focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="language-select">
+<option>English</option>
+<option>French</option>
+<option>Arabic</option>
+<option>Mixed</option>
+</select>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="flex-1">
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="detail-select">Extraction Detail</label>
+<div class="relative">
+<select class="w-full appearance-none bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md rounded-lg pl-md pr-xl py-sm focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="detail-select">
+<option>Standard</option>
+<option>Brief</option>
+<option>Comprehensive</option>
+</select>
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-on-surface-variant pointer-events-none" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Main Text Area -->
+<div class="flex-grow flex flex-col">
+<label class="block font-label-sm text-label-sm text-on-surface mb-xs" for="source-text">Source Text</label>
+<textarea class="w-full flex-grow resize-none bg-surface-container-lowest border border-outline-variant text-on-surface font-body-md text-body-md rounded-lg p-md focus:outline-none focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="source-text" placeholder="Describe your career aspiration, paste a job posting, or outline course objectives here..." rows="8"></textarea>
+<div class="flex justify-between items-center mt-xs">
+<span class="font-body-sm text-body-sm text-on-surface-variant">0 / 5000 chars</span>
+<button class="text-secondary font-label-md text-label-md hover:text-secondary-fixed-dim transition-colors flex items-center gap-xs">
+<span class="material-symbols-outlined text-[18px]" data-icon="upload_file">upload_file</span>
+                            Upload Doc
+                        </button>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-sm border-t border-outline-variant">
+<button class="w-full bg-gradient-to-r from-tertiary-container to-secondary text-on-primary font-headline-sm text-headline-sm py-md rounded-lg shadow-md hover:shadow-lg transition-all flex justify-center items-center gap-sm active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="memory">memory</span>
+                        Generate Profile
+                    </button>
+</div>
+</div>
+</div>
+<!-- Preview/Empty State (Right) -->
+<div class="hidden lg:flex flex-1 max-w-md flex-col justify-center items-center bg-surface-container-low rounded-xl border border-outline-variant border-dashed p-xl text-center relative overflow-hidden">
+<!-- Abstract background decorative elements to imply structure -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(circle at 2px 2px, var(--tw-colors-secondary) 1px, transparent 0); background-size: 24px 24px;"></div>
+<div class="relative z-10 flex flex-col items-center">
+<div class="w-24 h-24 mb-lg rounded-full bg-surface-container-highest flex items-center justify-center border border-outline-variant shadow-sm">
+<span class="material-symbols-outlined text-[48px] text-on-surface-variant opacity-50" data-icon="account_tree">account_tree</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-sm">Awaiting Input</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs mb-lg">Provide source text on the left to generate a structured, AI-verified skill matrix and pathway analysis.</p>
+<!-- Mock Skeleton UI -->
+<div class="w-full max-w-sm flex flex-col gap-md opacity-40">
+<div class="h-8 bg-surface-container-highest rounded-md w-3/4 mx-auto"></div>
+<div class="flex gap-sm justify-center">
+<div class="h-6 bg-surface-container-highest rounded-full w-16"></div>
+<div class="h-6 bg-surface-container-highest rounded-full w-24"></div>
+<div class="h-6 bg-surface-container-highest rounded-full w-20 border-l-2 border-tertiary-fixed-dim"></div>
+</div>
+<div class="h-px bg-outline-variant w-full my-sm"></div>
+<div class="h-4 bg-surface-container-highest rounded w-full"></div>
+<div class="h-4 bg-surface-container-highest rounded w-5/6"></div>
+<div class="h-4 bg-surface-container-highest rounded w-4/6"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low border-t border-outline-variant full-width mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-lg px-margin-desktop max-w-container-max mx-auto w-full">
+<span class="font-headline-sm text-headline-sm text-primary mb-md md:mb-0">SKILL-Bridge</span>
+<div class="flex gap-lg mb-md md:mb-0">
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-all duration-200" href="#">ESCO Info</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-all duration-200" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-secondary transition-all duration-200" href="#">About SKILL-Bridge</a>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">© 2024 SKILL-Bridge. All rights reserved.</span>
+</div>
+</footer>
+</body></html>

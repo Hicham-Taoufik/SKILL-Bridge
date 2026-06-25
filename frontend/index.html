@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SKILL-Bridge — Build Your Skill Profile</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/static/app.css"/>
+</head>
+<body>
+  <!-- Screen 1 + 2 share nav -->
+  <header class="stitch-nav" id="main-nav">
+    <span class="stitch-nav-brand">SKILL-Bridge</span>
+    <a id="hf-link" class="nav-hf-link" href="https://huggingface.co/hicham-taoufik/SKILL-Bridge" target="_blank" rel="noopener">Model on Hugging Face</a>
+  </header>
+
+  <div id="status-banner" class="status-banner status-loading">Checking system status…</div>
+
+  <!-- SCREEN 1: Input form -->
+  <main class="screen screen-input" id="screen-input">
+    <div class="main-layout">
+      <section class="form-column">
+        <div class="stitch-page-title">
+          <h1>Build Your Skill Profile</h1>
+          <p>Analyze texts to extract, structure, and verify core competencies using our AI engine.</p>
+        </div>
+
+        <div class="stitch-card">
+          <label class="stitch-label">Quick Start Presets</label>
+          <div class="preset-row" id="preset-row"></div>
+
+          <label class="stitch-label-plain">Analysis Target</label>
+          <div class="segmented" id="input-type-segment">
+            <button type="button" class="segment active" data-value="target_occupation">Career Goal</button>
+            <button type="button" class="segment" data-value="job_title">Job Posting</button>
+            <button type="button" class="segment segment-sm" data-value="degree">Degree</button>
+            <button type="button" class="segment segment-sm" data-value="module">Course</button>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="language">Source Language</label>
+              <div class="select-wrap">
+                <select id="language">
+                  <option value="English">English</option>
+                  <option value="French" selected>French</option>
+                  <option value="Arabic">Arabic</option>
+                  <option value="Mixed">Mixed</option>
+                </select>
+                <span class="material-symbols-outlined select-chevron">expand_more</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="detail-level">Extraction Detail</label>
+              <div class="select-wrap">
+                <select id="detail-level">
+                  <option value="Brief">Brief</option>
+                  <option value="Standard" selected>Standard</option>
+                  <option value="Comprehensive">Comprehensive</option>
+                </select>
+                <span class="material-symbols-outlined select-chevron">expand_more</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="source-text">Source Text</label>
+            <textarea id="source-text" rows="8" maxlength="5000" placeholder="Describe your career aspiration, paste a job posting, or outline course objectives here...">Je souhaite devenir analyste de données. Quelles compétences sont requises ?</textarea>
+            <div class="textarea-meta">
+              <span id="char-count">0 / 5000 chars</span>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" id="generate-btn" class="btn-generate">
+              <span class="material-symbols-outlined">memory</span>
+              Generate Profile
+            </button>
+          </div>
+          <p id="eta-hint" class="eta-hint"></p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- SCREEN 2: Loading overlay (full-page, dimmed backdrop) -->
+  <div class="loading-overlay hidden" id="loading-overlay" aria-live="polite">
+    <div class="stitch-loading-card" id="loading-card">
+      <div class="loader-wrap">
+        <div class="stitch-loader"></div>
+        <span class="material-symbols-outlined loader-icon">memory</span>
+      </div>
+      <h2 class="pulse-text">AI is analyzing your description...</h2>
+      <p class="loading-stage" id="loading-stage">Starting analysis… · 0s elapsed · ~90s remaining</p>
+      <div class="stitch-progress-track">
+        <div class="stitch-progress-fill" id="loading-progress" style="width:10%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREEN 3: Full-width results -->
+  <main class="screen screen-results hidden" id="screen-results">
+    <div class="results-toolbar">
+      <button type="button" id="new-generation-btn" class="btn-back">
+        <span class="material-symbols-outlined">arrow_back</span>
+        Start New Generation
+      </button>
+      <div class="results-toolbar-actions">
+        <button type="button" id="export-json-btn" class="btn-outline">
+          <span class="material-symbols-outlined">download</span>
+          Export JSON
+        </button>
+        <button type="button" id="copy-essential-btn" class="btn-outline">
+          <span class="material-symbols-outlined">content_copy</span>
+          Copy Essential
+        </button>
+        <button type="button" id="copy-optional-btn" class="btn-outline">
+          <span class="material-symbols-outlined">content_copy</span>
+          Copy Optional
+        </button>
+      </div>
+    </div>
+    <div id="results-content" class="results-content"></div>
+  </main>
+
+  <footer class="stitch-footer">
+    <span class="stitch-footer-brand">SKILL-Bridge</span>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

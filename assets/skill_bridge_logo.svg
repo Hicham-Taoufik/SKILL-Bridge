@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="SKILL-Bridge logo">
+  <defs>
+    <linearGradient id="sb-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="sb-bridge" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#sb-grad)" opacity="0.12"/>
+  <circle cx="28" cy="38" r="11" fill="#ea580c"/>
+  <circle cx="92" cy="38" r="11" fill="#2563eb"/>
+  <path d="M28 49 C28 72 60 78 60 78 C60 78 92 72 92 49" fill="none" stroke="url(#sb-bridge)" stroke-width="7" stroke-linecap="round"/>
+  <rect x="52" y="74" width="16" height="22" rx="4" fill="#1e293b" opacity="0.85"/>
+  <circle cx="38" cy="34" r="4" fill="#fff" opacity="0.9"/>
+  <circle cx="82" cy="34" r="4" fill="#fff" opacity="0.9"/>
+  <path d="M24 96 H96" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>
