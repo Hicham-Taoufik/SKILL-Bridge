@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "sb": {
+    "n": 990,
+    "schema_pct": 90.0,
+    "micro_f1": 0.324,
+    "micro_f1_raw": 0.32406280944971,
+    "ci95": [
+      0.311,
+      0.339
+    ]
+  },
+  "r1": {
+    "n": 990,
+    "schema_pct": 100.0,
+    "micro_f1": 0.929,
+    "micro_f1_raw": 0.9287624736949291,
+    "ci95": [
+      0.919,
+      0.939
+    ]
+  },
+  "r2": {
+    "n": 990,
+    "schema_pct": 100.0,
+    "micro_f1": 0.097,
+    "micro_f1_raw": 0.09711508111861626,
+    "ci95": [
+      0.092,
+      0.102
+    ]
+  },
+  "leakage": {
+    "fingerprint_pct": 94.8,
+    "exact_or_near_pct": 15.2,
+    "fingerprint_n": 938,
+    "exact_n": 142,
+    "near_n": 8,
+    "n": 990
+  }
+}

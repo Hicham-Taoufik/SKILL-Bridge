@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.pem
+*.key
+secrets/
+RECRUITER_KEY.md
+*_KEY.jsonl
+*.safetensors
+*.bin
+checkpoints/
+.cursor/

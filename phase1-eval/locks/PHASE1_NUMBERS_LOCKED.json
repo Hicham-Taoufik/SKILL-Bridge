@@ -1,0 +1,11 @@
+{
+  "schema_pct": 90.0,
+  "sb_f1": 0.324,
+  "r1_f1": 0.929,
+  "r2_f1": 0.097,
+  "fingerprint_pct": 94.8,
+  "exact_or_near_pct": 15.2,
+  "n_test": 990,
+  "split": "ucb_profiles_v2_test.jsonl",
+  "note": "90.7% is trainer mean_token_accuracy, not skill F1. R1 is ontology prior; SKILL-Bridge does not beat lookup on this leaky split."
+}

@@ -1,0 +1,72 @@
+{
+  "n": 990,
+  "json_parse_fail": 91,
+  "json_parse_fail_note": "semantic eval treats these as empty pred (91 in locked report)",
+  "schema_fail_among_parsed": 8,
+  "count_mismatch_among_schema_ok": 190,
+  "likely_truncation": 5,
+  "buckets": {
+    "structurally_ok": 701,
+    "syntax_truncated_or_malformed": 5,
+    "count_mismatch": 190,
+    "schema_invalid": 8,
+    "syntax_extra_data": 84,
+    "syntax_control_char": 2
+  },
+  "optional_collapse": {
+    "essential_micro_f1": 0.3522,
+    "optional_micro_f1": 0.1588,
+    "rows_gold_optional_leaked_into_pred_essential": 541,
+    "rows_pred_optional_empty_but_gold_has_optional": 42,
+    "mean_gold_optional_labels": 15.73,
+    "mean_pred_optional_labels": 18.85
+  },
+  "by_language": {
+    "ar": {
+      "structurally_ok": 256,
+      "schema_invalid": 5,
+      "syntax_extra_data": 26,
+      "count_mismatch": 68,
+      "syntax_control_char": 1
+    },
+    "fr": {
+      "structurally_ok": 229,
+      "count_mismatch": 57,
+      "syntax_extra_data": 28,
+      "syntax_truncated_or_malformed": 1,
+      "schema_invalid": 3,
+      "syntax_control_char": 1
+    },
+    "en": {
+      "structurally_ok": 216,
+      "syntax_truncated_or_malformed": 4,
+      "count_mismatch": 65,
+      "syntax_extra_data": 30
+    }
+  },
+  "by_input_type": {
+    "target_occupation": {
+      "structurally_ok": 249,
+      "count_mismatch": 72,
+      "syntax_extra_data": 36,
+      "syntax_truncated_or_malformed": 1
+    },
+    "job_title": {
+      "structurally_ok": 268,
+      "count_mismatch": 67,
+      "syntax_extra_data": 40,
+      "syntax_control_char": 2
+    },
+    "degree": {
+      "syntax_truncated_or_malformed": 4,
+      "structurally_ok": 96,
+      "schema_invalid": 8,
+      "count_mismatch": 26
+    },
+    "module": {
+      "count_mismatch": 25,
+      "syntax_extra_data": 8,
+      "structurally_ok": 88
+    }
+  }
+}

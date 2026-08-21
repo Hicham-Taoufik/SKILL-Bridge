@@ -1,0 +1,144 @@
+{
+  "step": "1.4_leakage_audit",
+  "n_train": 8117,
+  "n_test": 990,
+  "near_dup_definition": "token Jaccard ≥ 0.9 on normalized input text; excludes exact",
+  "exact_definition": "normalized input text identical (lower+collapse_ws)",
+  "occupation_definition": "normalized resolved_title exact match to ≥1 train row",
+  "fingerprint_definition": "frozenset(normalized essential∪optional) exact match to ≥1 train row",
+  "heavy_overlap_definition": "exact OR near-dup OR occupation OR skill fingerprint",
+  "overall": {
+    "exact_text": {
+      "n": 142,
+      "pct": 14.34
+    },
+    "near_dup": {
+      "n": 8,
+      "pct": 0.81
+    },
+    "occupation": {
+      "n": 150,
+      "pct": 15.15
+    },
+    "skill_fingerprint": {
+      "n": 938,
+      "pct": 94.75
+    },
+    "heavy_overlap": {
+      "n": 939,
+      "pct": 94.85
+    },
+    "exact_or_near_text": {
+      "n": 150,
+      "pct": 15.15
+    }
+  },
+  "by_language": {
+    "ar": {
+      "n": 356,
+      "exact": 46,
+      "near": 1,
+      "occupation": 50,
+      "fingerprint": 339,
+      "heavy": 339,
+      "exact_pct": 12.92,
+      "near_pct": 0.28,
+      "occupation_pct": 14.04,
+      "fingerprint_pct": 95.22,
+      "heavy_pct": 95.22
+    },
+    "en": {
+      "n": 315,
+      "exact": 46,
+      "near": 4,
+      "occupation": 48,
+      "fingerprint": 298,
+      "heavy": 299,
+      "exact_pct": 14.6,
+      "near_pct": 1.27,
+      "occupation_pct": 15.24,
+      "fingerprint_pct": 94.6,
+      "heavy_pct": 94.92
+    },
+    "fr": {
+      "n": 319,
+      "exact": 50,
+      "near": 3,
+      "occupation": 52,
+      "fingerprint": 301,
+      "heavy": 301,
+      "exact_pct": 15.67,
+      "near_pct": 0.94,
+      "occupation_pct": 16.3,
+      "fingerprint_pct": 94.36,
+      "heavy_pct": 94.36
+    }
+  },
+  "by_input_type": {
+    "degree": {
+      "n": 134,
+      "exact": 21,
+      "near": 1,
+      "occupation": 22,
+      "fingerprint": 126,
+      "heavy": 126,
+      "exact_pct": 15.67,
+      "near_pct": 0.75,
+      "occupation_pct": 16.42,
+      "fingerprint_pct": 94.03,
+      "heavy_pct": 94.03
+    },
+    "job_title": {
+      "n": 377,
+      "exact": 57,
+      "near": 1,
+      "occupation": 59,
+      "fingerprint": 358,
+      "heavy": 358,
+      "exact_pct": 15.12,
+      "near_pct": 0.27,
+      "occupation_pct": 15.65,
+      "fingerprint_pct": 94.96,
+      "heavy_pct": 94.96
+    },
+    "module": {
+      "n": 121,
+      "exact": 17,
+      "near": 0,
+      "occupation": 20,
+      "fingerprint": 115,
+      "heavy": 115,
+      "exact_pct": 14.05,
+      "near_pct": 0.0,
+      "occupation_pct": 16.53,
+      "fingerprint_pct": 95.04,
+      "heavy_pct": 95.04
+    },
+    "target_occupation": {
+      "n": 358,
+      "exact": 47,
+      "near": 6,
+      "occupation": 49,
+      "fingerprint": 339,
+      "heavy": 340,
+      "exact_pct": 13.13,
+      "near_pct": 1.68,
+      "occupation_pct": 13.69,
+      "fingerprint_pct": 94.69,
+      "heavy_pct": 94.97
+    }
+  },
+  "cooccurrence": {
+    "occupation_only": 0,
+    "fingerprint_only": 781,
+    "occupation_and_fingerprint": 150,
+    "exact_and_fingerprint": 142,
+    "exact_and_occupation": 142
+  },
+  "diagnostics": {
+    "fingerprint_overlap_empty_skills": 48,
+    "fingerprint_overlap_nonempty": 890,
+    "fingerprint_overlap_nonempty_pct": 89.9,
+    "note": "High fingerprint % is expected: gold skill sets are ESCO occupation profiles. Many matches are the same occupation under different language titles (resolved_title string differs; skill frozenset identical). Occupation-% alone undercounts cross-lingual concept reuse."
+  }
+}

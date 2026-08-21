@@ -1,0 +1,18 @@
+{
+  "name": "R1_esco_lookup",
+  "pred": "predictions/baseline_r1_text_990.jsonl",
+  "n": 990,
+  "schema_pct": 100.0,
+  "micro_f1": 0.928762,
+  "precision": 0.877026,
+  "recall": 0.986986,
+  "bootstrap": {
+    "B": 1000,
+    "mean": 0.928875,
+    "std": 0.005139,
+    "ci95": [
+      0.918917,
+      0.938629
+    ]
+  }
+}

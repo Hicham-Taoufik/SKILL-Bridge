@@ -1,0 +1,186 @@
+{
+  "step": "1.2_structural",
+  "model": "/home/aphelionx1/SKILL-Bridge-phase1/inputs/skill_bridge_merged_local",
+  "test_jsonl": "/home/aphelionx1/SKILL-Bridge-phase1/inputs/ucb_profiles_v2_test.jsonl",
+  "n_requested": 990,
+  "n_scored": 990,
+  "settings": {
+    "system_prompt": "HF/run_skill_bridge",
+    "json_prefix": true,
+    "temperature": 0.0,
+    "do_sample": false,
+    "max_new_tokens": 1536,
+    "repetition_penalty": 1.12,
+    "enable_thinking": false
+  },
+  "summary": {
+    "n": 990,
+    "overall": {
+      "parse_ok": {
+        "ok": 899,
+        "pct": 90.81
+      },
+      "schema_ok": {
+        "ok": 891,
+        "pct": 90.0
+      },
+      "count_consistent": {
+        "ok": 709,
+        "pct": 71.62
+      },
+      "no_forbidden_uri": {
+        "ok": 990,
+        "pct": 100.0
+      }
+    },
+    "by_language": {
+      "ar": {
+        "n": 356,
+        "parse_ok": {
+          "ok": 329,
+          "pct": 92.42
+        },
+        "schema_ok": {
+          "ok": 324,
+          "pct": 91.01
+        },
+        "count_consistent": {
+          "ok": 261,
+          "pct": 73.31
+        },
+        "no_forbidden_uri": {
+          "ok": 356,
+          "pct": 100.0
+        }
+      },
+      "en": {
+        "n": 315,
+        "parse_ok": {
+          "ok": 281,
+          "pct": 89.21
+        },
+        "schema_ok": {
+          "ok": 281,
+          "pct": 89.21
+        },
+        "count_consistent": {
+          "ok": 216,
+          "pct": 68.57
+        },
+        "no_forbidden_uri": {
+          "ok": 315,
+          "pct": 100.0
+        }
+      },
+      "fr": {
+        "n": 319,
+        "parse_ok": {
+          "ok": 289,
+          "pct": 90.6
+        },
+        "schema_ok": {
+          "ok": 286,
+          "pct": 89.66
+        },
+        "count_consistent": {
+          "ok": 232,
+          "pct": 72.73
+        },
+        "no_forbidden_uri": {
+          "ok": 319,
+          "pct": 100.0
+        }
+      }
+    },
+    "by_input_type": {
+      "degree": {
+        "n": 134,
+        "parse_ok": {
+          "ok": 130,
+          "pct": 97.01
+        },
+        "schema_ok": {
+          "ok": 122,
+          "pct": 91.04
+        },
+        "count_consistent": {
+          "ok": 104,
+          "pct": 77.61
+        },
+        "no_forbidden_uri": {
+          "ok": 134,
+          "pct": 100.0
+        }
+      },
+      "job_title": {
+        "n": 377,
+        "parse_ok": {
+          "ok": 335,
+          "pct": 88.86
+        },
+        "schema_ok": {
+          "ok": 335,
+          "pct": 88.86
+        },
+        "count_consistent": {
+          "ok": 268,
+          "pct": 71.09
+        },
+        "no_forbidden_uri": {
+          "ok": 377,
+          "pct": 100.0
+        }
+      },
+      "module": {
+        "n": 121,
+        "parse_ok": {
+          "ok": 113,
+          "pct": 93.39
+        },
+        "schema_ok": {
+          "ok": 113,
+          "pct": 93.39
+        },
+        "count_consistent": {
+          "ok": 88,
+          "pct": 72.73
+        },
+        "no_forbidden_uri": {
+          "ok": 121,
+          "pct": 100.0
+        }
+      },
+      "target_occupation": {
+        "n": 358,
+        "parse_ok": {
+          "ok": 321,
+          "pct": 89.66
+        },
+        "schema_ok": {
+          "ok": 321,
+          "pct": 89.66
+        },
+        "count_consistent": {
+          "ok": 249,
+          "pct": 69.55
+        },
+        "no_forbidden_uri": {
+          "ok": 358,
+          "pct": 100.0
+        }
+      }
+    },
+    "issue_counts": {
+      "json_parse: Expecting ',' delimiter: line 1 column 39 (char 38)": 4,
+      "count_mismatch": 190,
+      "schema: 1 validation error for ProfileOutputUCB\nresolved_title\n  String should have at least 1 character [type=string_too_short, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/string_too_short": 8,
+      "json_parse: Extra data: line 1 column 40 (char 39)": 8,
+      "json_parse: Extra data: line 1 column 51 (char 50)": 36,
+      "json_parse: Extra data: line 1 column 43 (char 42)": 39,
+      "json_parse: Expecting ',' delimiter: line 1 column 1295 (char 1294)": 1,
+      "json_parse: Extra data: line 1 column 1382 (char 1381)": 1,
+      "json_parse: Invalid control character at: line 1 column 397 (char 396)": 1,
+      "json_parse: Invalid control character at: line 1 column 417 (char 416)": 1
+    }
+  }
+}

@@ -34,3 +34,8 @@ models/
 *.safetensors
 *.bin
 *.gguf
+
+# Phase 1 frozen eval pack is intentionally versioned (reproducibility artifact)
+!phase1-eval/data/
+!phase1-eval/data/*.jsonl
+!phase1-eval/predictions/*.jsonl

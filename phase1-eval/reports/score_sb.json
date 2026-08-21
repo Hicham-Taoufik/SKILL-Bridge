@@ -1,0 +1,18 @@
+{
+  "name": "SKILL_Bridge",
+  "pred": "predictions/structural_990.jsonl",
+  "n": 990,
+  "schema_pct": 90.0,
+  "micro_f1": 0.324063,
+  "precision": 0.317858,
+  "recall": 0.330515,
+  "bootstrap": {
+    "B": 1000,
+    "mean": 0.324369,
+    "std": 0.007363,
+    "ci95": [
+      0.310829,
+      0.338997
+    ]
+  }
+}

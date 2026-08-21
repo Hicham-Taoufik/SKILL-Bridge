@@ -1,0 +1,18 @@
+{
+  "name": "R2_dense",
+  "pred": "predictions/baseline_r2_dense_990.jsonl",
+  "n": 990,
+  "schema_pct": 100.0,
+  "micro_f1": 0.097115,
+  "precision": 0.08633,
+  "recall": 0.11098,
+  "bootstrap": {
+    "B": 1000,
+    "mean": 0.097056,
+    "std": 0.002535,
+    "ci95": [
+      0.092219,
+      0.101907
+    ]
+  }
+}

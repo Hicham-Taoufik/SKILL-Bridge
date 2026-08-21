@@ -1,0 +1,12 @@
+{
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 1536,
+  "repetition_penalty": 1.12,
+  "enable_thinking": false,
+  "json_prefix": true,
+  "system_prompt": "HF/run_skill_bridge",
+  "split": "ucb_profiles_v2_test.jsonl",
+  "n": 990,
+  "f1": "exact match after normalize; combined essential ∪ optional"
+}
