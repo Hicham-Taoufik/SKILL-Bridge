@@ -1,0 +1,58 @@
+Skipping import of cpp extensions due to incompatible torch version. Please upgrade to torch >= 2.11.0 (found 2.10.0+cu128).
+/opt/fusionforge/venv/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3644.07it/s]
+[1mXLMRobertaModel LOAD REPORT[0m from: intfloat/multilingual-e5-base
+Key                     | Status     |  | 
+------------------------+------------+--+-
+embeddings.position_ids | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Encoding 7341 train passages...
+Batches:   0%|          | 0/115 [00:00<?, ?it/s]Batches:   1%|          | 1/115 [00:00<01:51,  1.02it/s]Batches:   2%|▏         | 2/115 [00:01<00:52,  2.14it/s]Batches:   3%|▎         | 3/115 [00:01<00:33,  3.31it/s]Batches:   3%|▎         | 4/115 [00:01<00:25,  4.42it/s]Batches:   4%|▍         | 5/115 [00:01<00:20,  5.39it/s]Batches:   5%|▌         | 6/115 [00:01<00:17,  6.37it/s]Batches:   6%|▌         | 7/115 [00:01<00:14,  7.22it/s]Batches:   7%|▋         | 8/115 [00:01<00:13,  7.81it/s]Batches:   9%|▊         | 10/115 [00:01<00:11,  8.81it/s]Batches:  10%|█         | 12/115 [00:02<00:10,  9.60it/s]Batches:  12%|█▏        | 14/115 [00:02<00:10, 10.04it/s]Batches:  14%|█▍        | 16/115 [00:02<00:09, 10.12it/s]Batches:  16%|█▌        | 18/115 [00:02<00:09, 10.17it/s]Batches:  17%|█▋        | 20/115 [00:02<00:08, 10.66it/s]Batches:  19%|█▉        | 22/115 [00:03<00:08, 10.77it/s]Batches:  21%|██        | 24/115 [00:03<00:08, 10.68it/s]Batches:  23%|██▎       | 26/115 [00:03<00:08, 10.97it/s]Batches:  24%|██▍       | 28/115 [00:03<00:07, 11.24it/s]Batches:  26%|██▌       | 30/115 [00:03<00:07, 11.41it/s]Batches:  28%|██▊       | 32/115 [00:03<00:07, 11.31it/s]Batches:  30%|██▉       | 34/115 [00:04<00:07, 11.34it/s]Batches:  31%|███▏      | 36/115 [00:04<00:06, 11.68it/s]Batches:  33%|███▎      | 38/115 [00:04<00:06, 11.88it/s]Batches:  35%|███▍      | 40/115 [00:04<00:06, 12.11it/s]Batches:  37%|███▋      | 42/115 [00:04<00:05, 12.31it/s]Batches:  38%|███▊      | 44/115 [00:04<00:05, 12.33it/s]Batches:  40%|████      | 46/115 [00:05<00:05, 12.39it/s]Batches:  42%|████▏     | 48/115 [00:05<00:05, 12.49it/s]Batches:  43%|████▎     | 50/115 [00:05<00:05, 12.09it/s]Batches:  45%|████▌     | 52/115 [00:05<00:05, 12.37it/s]Batches:  47%|████▋     | 54/115 [00:05<00:04, 12.70it/s]Batches:  49%|████▊     | 56/115 [00:05<00:04, 12.85it/s]Batches:  50%|█████     | 58/115 [00:05<00:04, 13.06it/s]Batches:  52%|█████▏    | 60/115 [00:06<00:04, 13.19it/s]Batches:  54%|█████▍    | 62/115 [00:06<00:04, 13.21it/s]Batches:  56%|█████▌    | 64/115 [00:06<00:03, 13.28it/s]Batches:  57%|█████▋    | 66/115 [00:06<00:03, 13.53it/s]Batches:  59%|█████▉    | 68/115 [00:06<00:03, 13.63it/s]Batches:  61%|██████    | 70/115 [00:06<00:03, 13.77it/s]Batches:  63%|██████▎   | 72/115 [00:06<00:03, 13.81it/s]Batches:  64%|██████▍   | 74/115 [00:07<00:03, 13.08it/s]Batches:  66%|██████▌   | 76/115 [00:07<00:02, 13.38it/s]Batches:  68%|██████▊   | 78/115 [00:07<00:02, 13.78it/s]Batches:  70%|██████▉   | 80/115 [00:07<00:02, 14.01it/s]Batches:  71%|███████▏  | 82/115 [00:07<00:02, 14.19it/s]Batches:  73%|███████▎  | 84/115 [00:07<00:02, 14.18it/s]Batches:  75%|███████▍  | 86/115 [00:07<00:02, 14.28it/s]Batches:  77%|███████▋  | 88/115 [00:08<00:01, 14.18it/s]Batches:  78%|███████▊  | 90/115 [00:08<00:01, 14.40it/s]Batches:  80%|████████  | 92/115 [00:08<00:01, 14.55it/s]Batches:  82%|████████▏ | 94/115 [00:08<00:01, 14.54it/s]Batches:  83%|████████▎ | 96/115 [00:08<00:01, 14.39it/s]Batches:  85%|████████▌ | 98/115 [00:08<00:01, 14.71it/s]Batches:  87%|████████▋ | 100/115 [00:08<00:00, 15.04it/s]Batches:  89%|████████▊ | 102/115 [00:09<00:00, 15.17it/s]Batches:  90%|█████████ | 104/115 [00:09<00:00, 15.61it/s]Batches:  94%|█████████▍| 108/115 [00:09<00:00, 20.55it/s]Batches:  97%|█████████▋| 112/115 [00:09<00:00, 23.80it/s]Batches: 100%|██████████| 115/115 [00:09<00:00, 12.08it/s]
+Encoding 1287 test queries...
+Batches:   0%|          | 0/21 [00:00<?, ?it/s]Batches:   5%|▍         | 1/21 [00:00<00:02,  8.32it/s]Batches:  10%|▉         | 2/21 [00:00<00:02,  8.65it/s]Batches:  14%|█▍        | 3/21 [00:00<00:01,  9.16it/s]Batches:  24%|██▍       | 5/21 [00:00<00:01, 10.10it/s]Batches:  33%|███▎      | 7/21 [00:00<00:01, 10.81it/s]Batches:  43%|████▎     | 9/21 [00:00<00:01, 11.35it/s]Batches:  52%|█████▏    | 11/21 [00:00<00:00, 11.96it/s]Batches:  62%|██████▏   | 13/21 [00:01<00:00, 12.47it/s]Batches:  71%|███████▏  | 15/21 [00:01<00:00, 12.98it/s]Batches:  81%|████████  | 17/21 [00:01<00:00, 13.46it/s]Batches:  90%|█████████ | 19/21 [00:01<00:00, 14.02it/s]Batches: 100%|██████████| 21/21 [00:01<00:00, 12.86it/s]
+{
+  "embedder": "intfloat/multilingual-e5-base",
+  "n_train_rows_indexed": 7341,
+  "n_train_concepts": 2578,
+  "n_test_scored": 1287,
+  "note": "Non-circular: copies gold skills from nearest TRAIN neighbour only. Not R1.",
+  "knn1": {
+    "micro_f1": 0.181227,
+    "precision": 0.180272,
+    "recall": 0.182193,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.181448,
+      "std": 0.008584,
+      "ci95": [
+        0.165322,
+        0.198801
+      ]
+    }
+  },
+  "knn_concept": {
+    "micro_f1": 0.143752,
+    "precision": 0.144929,
+    "recall": 0.142593,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.143976,
+      "std": 0.007592,
+      "ci95": [
+        0.129549,
+        0.158955
+      ]
+    }
+  },
+  "command": "knn_over_train.py --model intfloat/multilingual-e5-base --seed 42"
+}

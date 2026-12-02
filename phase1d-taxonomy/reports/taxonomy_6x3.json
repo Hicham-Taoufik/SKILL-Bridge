@@ -1,0 +1,235 @@
+{
+  "name": "PHASE1D_TAXONOMY_6x3",
+  "table": {
+    "systems": [
+      "lm_phase1b_test",
+      "knn1",
+      "lm_train_sample"
+    ],
+    "buckets": [
+      "a_exact_gold",
+      "b_field_swap",
+      "c_same_occupation_capped",
+      "d_other_occupation_esco",
+      "e_alt_or_edit_near",
+      "f_not_esco"
+    ],
+    "counts": {
+      "lm_phase1b_test": {
+        "a_exact_gold": 10973,
+        "b_field_swap": 2870,
+        "c_same_occupation_capped": 719,
+        "d_other_occupation_esco": 24814,
+        "e_alt_or_edit_near": 74,
+        "f_not_esco": 4590
+      },
+      "knn1": {
+        "a_exact_gold": 8668,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 396,
+        "d_other_occupation_esco": 39019,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "lm_train_sample": {
+        "a_exact_gold": 11369,
+        "b_field_swap": 2283,
+        "c_same_occupation_capped": 539,
+        "d_other_occupation_esco": 15965,
+        "e_alt_or_edit_near": 71,
+        "f_not_esco": 2869
+      }
+    },
+    "pct": {
+      "lm_phase1b_test": {
+        "a_exact_gold": 24.92,
+        "b_field_swap": 6.52,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 56.34,
+        "e_alt_or_edit_near": 0.17,
+        "f_not_esco": 10.42
+      },
+      "knn1": {
+        "a_exact_gold": 18.03,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.82,
+        "d_other_occupation_esco": 81.15,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "lm_train_sample": {
+        "a_exact_gold": 34.35,
+        "b_field_swap": 6.9,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 48.24,
+        "e_alt_or_edit_near": 0.21,
+        "f_not_esco": 8.67
+      }
+    },
+    "notes": {
+      "b_as_tp": true,
+      "scoring_b": "Essential∪optional exact F1 is field-agnostic: a gold label predicted in the opposite essential/optional field is still a TP (bucket b).",
+      "multiset_vs_set": "Taxonomy denominator counts every predicted essential∪optional token after normalisation (multiset). Exact F1 scorer uses sets per row (duplicates collapse)."
+    }
+  },
+  "systems": {
+    "lm_phase1b_test": {
+      "name": "lm_phase1b_test",
+      "n_rows": 1287,
+      "n_pred_tokens_multiset": 44040,
+      "n_pred_unique_labels_sum": 44019,
+      "multiset_vs_set_note": "Taxonomy denominator counts every predicted essential∪optional token after normalisation (multiset). Exact F1 scorer uses sets per row (duplicates collapse).",
+      "buckets": {
+        "a_exact_gold": 10973,
+        "b_field_swap": 2870,
+        "c_same_occupation_capped": 719,
+        "d_other_occupation_esco": 24814,
+        "e_alt_or_edit_near": 74,
+        "f_not_esco": 4590
+      },
+      "bucket_pct": {
+        "a_exact_gold": 24.92,
+        "b_field_swap": 6.52,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 56.34,
+        "e_alt_or_edit_near": 0.17,
+        "f_not_esco": 10.42
+      },
+      "bucket_pct_sum": 100.0,
+      "exact_f1": {
+        "precision": 0.314273,
+        "recall": 0.290777,
+        "f1": 0.302069,
+        "tp": 13834,
+        "fp": 30185,
+        "fn": 33742
+      },
+      "f1_if_c_credited_as_tp": {
+        "precision": 0.330607,
+        "recall": 0.301336,
+        "f1": 0.315293,
+        "tp": 14553,
+        "fp": 29466,
+        "fn": 33742,
+        "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+      },
+      "b_treated_as_tp_in_exact_f1": true,
+      "b_note": "Essential∪optional exact F1 is field-agnostic: a gold label predicted in the opposite essential/optional field is still a TP (bucket b)."
+    },
+    "knn1": {
+      "name": "knn1",
+      "n_rows": 1287,
+      "n_pred_tokens_multiset": 48083,
+      "n_pred_unique_labels_sum": 48083,
+      "multiset_vs_set_note": "Taxonomy denominator counts every predicted essential∪optional token after normalisation (multiset). Exact F1 scorer uses sets per row (duplicates collapse).",
+      "buckets": {
+        "a_exact_gold": 8668,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 396,
+        "d_other_occupation_esco": 39019,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "bucket_pct": {
+        "a_exact_gold": 18.03,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.82,
+        "d_other_occupation_esco": 81.15,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "bucket_pct_sum": 100.0,
+      "exact_f1": {
+        "precision": 0.180272,
+        "recall": 0.182193,
+        "f1": 0.181227,
+        "tp": 8668,
+        "fp": 39415,
+        "fn": 38908
+      },
+      "f1_if_c_credited_as_tp": {
+        "precision": 0.188507,
+        "recall": 0.188944,
+        "f1": 0.188725,
+        "tp": 9064,
+        "fp": 39019,
+        "fn": 38908,
+        "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+      },
+      "b_treated_as_tp_in_exact_f1": true,
+      "b_note": "Essential∪optional exact F1 is field-agnostic: a gold label predicted in the opposite essential/optional field is still a TP (bucket b)."
+    },
+    "lm_train_sample": {
+      "name": "lm_train_sample",
+      "n_rows": 1000,
+      "n_pred_tokens_multiset": 33096,
+      "n_pred_unique_labels_sum": 33081,
+      "multiset_vs_set_note": "Taxonomy denominator counts every predicted essential∪optional token after normalisation (multiset). Exact F1 scorer uses sets per row (duplicates collapse).",
+      "buckets": {
+        "a_exact_gold": 11369,
+        "b_field_swap": 2283,
+        "c_same_occupation_capped": 539,
+        "d_other_occupation_esco": 15965,
+        "e_alt_or_edit_near": 71,
+        "f_not_esco": 2869
+      },
+      "bucket_pct": {
+        "a_exact_gold": 34.35,
+        "b_field_swap": 6.9,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 48.24,
+        "e_alt_or_edit_near": 0.21,
+        "f_not_esco": 8.67
+      },
+      "bucket_pct_sum": 100.0,
+      "exact_f1": {
+        "precision": 0.412442,
+        "recall": 0.366823,
+        "f1": 0.388298,
+        "tp": 13644,
+        "fp": 19437,
+        "fn": 23551
+      },
+      "f1_if_c_credited_as_tp": {
+        "precision": 0.428705,
+        "recall": 0.375851,
+        "f1": 0.400542,
+        "tp": 14182,
+        "fp": 18899,
+        "fn": 23551,
+        "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+      },
+      "b_treated_as_tp_in_exact_f1": true,
+      "b_note": "Essential∪optional exact F1 is field-agnostic: a gold label predicted in the opposite essential/optional field is still a TP (bucket b)."
+    }
+  },
+  "f1_if_c_credited": {
+    "lm_phase1b_test": {
+      "precision": 0.330607,
+      "recall": 0.301336,
+      "f1": 0.315293,
+      "tp": 14553,
+      "fp": 29466,
+      "fn": 33742,
+      "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+    },
+    "knn1": {
+      "precision": 0.188507,
+      "recall": 0.188944,
+      "f1": 0.188725,
+      "tp": 9064,
+      "fp": 39019,
+      "fn": 38908,
+      "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+    },
+    "lm_train_sample": {
+      "precision": 0.428705,
+      "recall": 0.375851,
+      "f1": 0.400542,
+      "tp": 14182,
+      "fp": 18899,
+      "fn": 23551,
+      "note": "Pred labels in gold∪uncapped occupation inventory count as TP; FN vs capped gold only."
+    }
+  }
+}

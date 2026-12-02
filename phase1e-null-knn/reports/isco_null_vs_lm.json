@@ -1,0 +1,57 @@
+{
+  "lm_meta": {
+    "n_rows_scored": 1287,
+    "n_d_tokens": 24814,
+    "denominator": "multiset of LM predicted essential\u222aoptional tokens classified as bucket (d) on Phase1b nonempty test rows",
+    "n_unmapped": 174,
+    "pct_d_with_gt10_witnesses": 81.26,
+    "multi_witness_rule": "Closest ISCO among all witnessing occupations vs the fixed query occupation (same_minor > same_major > unrelated; tie-break by URI).",
+    "witness_count_mean": 58.58,
+    "witness_count_median": 31
+  },
+  "lm_dist": {
+    "n": 24814,
+    "counts": {
+      "same_minor": 14914,
+      "same_major": 7042,
+      "unrelated": 2684,
+      "unknown": 174
+    },
+    "pct": {
+      "same_minor": 60.1,
+      "same_major": 28.38,
+      "unrelated": 10.82,
+      "unknown": 0.7
+    }
+  },
+  "null": {
+    "seed": 42,
+    "draws_per_token": 5,
+    "n_lm_d_tokens": 24814,
+    "n_null_trials": 124070,
+    "n_sample_fail": 0,
+    "frequency_match": "exact occupation-attestation count, expanding \u00b1delta until nonempty bin; exclude self",
+    "witness_rule": "same as LM: closest ISCO among witnesses of the sampled skill vs fixed query occupation",
+    "pooled_counts": {
+      "same_minor": 23218,
+      "same_major": 59291,
+      "unrelated": 41561,
+      "unknown": 0
+    },
+    "pooled_pct": {
+      "same_minor": 18.71,
+      "same_major": 47.79,
+      "unrelated": 33.5,
+      "unknown": 0.0
+    },
+    "same_minor_pct_per_draw": [
+      18.93,
+      18.69,
+      18.84,
+      18.55,
+      18.55
+    ],
+    "same_minor_mean": 18.71,
+    "same_minor_std": 0.17
+  }
+}

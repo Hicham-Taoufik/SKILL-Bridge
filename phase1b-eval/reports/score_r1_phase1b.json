@@ -1,0 +1,28 @@
+{
+  "n_scored": 1287,
+  "n_all_rows": 1400,
+  "exclude_empty": true,
+  "schema_pct_all_rows": 100.0,
+  "micro_f1": 0.941978,
+  "precision": 0.890319,
+  "recall": 1.0,
+  "bootstrap_row": {
+    "B": 1000,
+    "mean": 0.942022,
+    "std": 0.003779,
+    "ci95": [
+      0.934522,
+      0.948852
+    ]
+  },
+  "bootstrap_cluster": {
+    "B": 1000,
+    "n_clusters": 455,
+    "mean": 0.941897,
+    "std": 0.006263,
+    "ci95": [
+      0.928796,
+      0.953614
+    ]
+  }
+}

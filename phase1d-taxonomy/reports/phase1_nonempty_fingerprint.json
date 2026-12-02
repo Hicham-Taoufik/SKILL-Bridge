@@ -1,0 +1,16 @@
+{
+  "definition": "Phase 1 leakage diagnostic nonempty: count of test rows whose nonempty skill fingerprint matches \u22651 train row, denominator = all test rows (empty\u2194empty matches excluded from numerator). Matches phase1-eval/reports/leakage_990_report.json diagnostics.",
+  "n_train": 8117,
+  "n_test": 990,
+  "fingerprint_overlap_all": {
+    "n": 938,
+    "pct": 94.75
+  },
+  "fingerprint_overlap_empty_skills": 48,
+  "fingerprint_overlap_nonempty": {
+    "n": 890,
+    "N": 990,
+    "pct": 89.9
+  },
+  "phase1b_style_nonempty_concepts_note": "Phase 1b nonempty uses concept_id!=EMPTY and nonempty fp over nonempty denom; Phase 1 hash-split rows lack concept_id in meta, so this report uses the Phase 1 leakage diagnostic (890/990 \u2248 89.9%)."
+}

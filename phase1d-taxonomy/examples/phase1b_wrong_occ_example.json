@@ -1,0 +1,82 @@
+{
+  "row_id": 1020,
+  "held_out_occupation_uri": "http://data.europa.eu/esco/occupation/8edd8bff-cb59-4c9c-ab0f-59e77d18be48",
+  "held_out_occupation_title": "predictive maintenance expert",
+  "concept_id": "http://data.europa.eu/esco/occupation/8edd8bff-cb59-4c9c-ab0f-59e77d18be48",
+  "language": "fr",
+  "input_type": "job_title",
+  "n_bucket_d_on_row": 55,
+  "emitted_bucket_d_skills": [
+    {
+      "skill": "production processes",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/24161923-e3e6-4096-b377-f1ee8a7ea31b",
+      "witness_occupation_title": "satellite engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "quality standards",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/0c7c9606-fde3-4658-8136-8fe0c9b8bd09",
+      "witness_occupation_title": "medical device engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "data mining",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/58db3ac6-5217-4d46-8a4c-126598be1d13",
+      "witness_occupation_title": "electric power generation engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "machine learning",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/7b4744a8-a4e3-4104-9b74-4ec54108af7b",
+      "witness_occupation_title": "microelectronics designer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "artificial neural networks",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/7b4744a8-a4e3-4104-9b74-4ec54108af7b",
+      "witness_occupation_title": "microelectronics designer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "computer science",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/716df735-77eb-47c8-8c06-d86e46903989",
+      "witness_occupation_title": "smart home engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "automation technology",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/4f4d33a1-0b41-4dd9-8a42-aeba5a3974ab",
+      "witness_occupation_title": "sensor engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "statistical analysis system software",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/58db3ac6-5217-4d46-8a4c-126598be1d13",
+      "witness_occupation_title": "electric power generation engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "types of metal",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/e6dfc67e-331e-4468-a249-347a08decbdb",
+      "witness_occupation_title": "microelectronics materials engineer",
+      "isco_distance": "same_minor"
+    },
+    {
+      "skill": "industrial engineering",
+      "bucket": "d_other_occupation_esco",
+      "witness_occupation_uri": "http://data.europa.eu/esco/occupation/24161923-e3e6-4096-b377-f1ee8a7ea31b",
+      "witness_occupation_title": "satellite engineer",
+      "isco_distance": "same_minor"
+    }
+  ],
+  "note": "Frozen Phase 1b rp=1.12 prediction; skills classified as bucket (d)."
+}

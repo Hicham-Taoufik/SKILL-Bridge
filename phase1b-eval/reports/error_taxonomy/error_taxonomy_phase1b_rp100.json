@@ -1,0 +1,241 @@
+{
+  "name": "phase1b_rp100",
+  "n_rows_nonempty": 1287,
+  "pred_label_buckets": {
+    "c_other_occupation_esco": 23497,
+    "e_not_esco": 5909,
+    "d_near_miss": 969,
+    "a_gold": 14477,
+    "b_same_occupation_esco": 730
+  },
+  "pred_label_bucket_pct": {
+    "c_other_occupation_esco": 51.55,
+    "e_not_esco": 12.96,
+    "d_near_miss": 2.13,
+    "a_gold": 31.76,
+    "b_same_occupation_esco": 1.6
+  },
+  "missed_gold_buckets": {
+    "missed_gold_in_occ_set": 33097,
+    "missed_gold_near_pred": 114
+  },
+  "examples": {
+    "a_gold": [
+      {
+        "row_id": 0,
+        "label": "use different communication channels",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "handle mail",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "insurance law",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "enforce financial policies",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "analyse claim files",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "control financial resources",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "obtain financial information",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "create insurance policies",
+        "side": "pred"
+      }
+    ],
+    "b_same_occupation_esco": [
+      {
+        "row_id": 5,
+        "label": "plan health and safety procedures",
+        "side": "pred"
+      },
+      {
+        "row_id": 5,
+        "label": "develop professional network",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "implement ict security policies",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "objective-c",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "typescript",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "provide ict consulting advice",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "ml (computer programming)",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "ajax",
+        "side": "pred"
+      }
+    ],
+    "c_other_occupation_esco": [
+      {
+        "row_id": 0,
+        "label": "communicate with customers",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "geographic areas",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "maintain customer service",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "apply numeracy skills",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "speak different languages",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "handle surveillance equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "e-procurement",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "e-commerce systems",
+        "side": "pred"
+      }
+    ],
+    "d_near_miss": [
+      {
+        "row_id": 0,
+        "label": "maintain mail sorting equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "manage financial risk mitigation",
+        "side": "pred"
+      },
+      {
+        "row_id": 6,
+        "label": "operate aviation radar equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 6,
+        "label": "work in an aviation maintenance team",
+        "side": "pred"
+      },
+      {
+        "row_id": 8,
+        "label": "advise customers on usage of products",
+        "side": "pred"
+      },
+      {
+        "row_id": 9,
+        "label": "apply air traffic control procedures",
+        "side": "pred"
+      },
+      {
+        "row_id": 9,
+        "label": "control air traffic",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "manage ict system changes",
+        "side": "pred"
+      }
+    ],
+    "e_not_esco": [
+      {
+        "row_id": 0,
+        "label": "handle mail processing activities",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "post office procedures",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "carry out mail statistics reports",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "manage mail order operations",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "sort mail",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "ensure mail security",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "negotiate insurance contracts",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "manage the handling of contractual information",
+        "side": "pred"
+      }
+    ]
+  },
+  "definitions": {
+    "a_gold": "exact normalized match to gold essential∪optional",
+    "b_same_occupation_esco": "EN ESCO preferred label in gold occupation skill set, not in gold row (cap/bucket)",
+    "c_other_occupation_esco": "valid ESCO skill label not in this occupation set",
+    "d_near_miss": "near-string of a gold/occ/ESCO label",
+    "e_not_esco": "not found as ESCO skill preferred/alt label"
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "embedder": "intfloat/multilingual-e5-base",
+  "length_policy": "Per-row N = |LM predicted skill set| on that test row (rp=1.12); fallback median=35 if empty pred.",
+  "median_lm_set_size": 35,
+  "n_train_indexed": 7341,
+  "n_test_scored": 1287,
+  "by_k": {
+    "k5": {
+      "k": 5,
+      "n_scored": 1287,
+      "length_policy": "Per-row N = |LM predicted skill set| on that test row (rp=1.12); fallback median=35 if empty pred.",
+      "median_lm_set_size": 35,
+      "exact_f1": {
+        "precision": 0.175951,
+        "recall": 0.178199,
+        "f1": 0.177068,
+        "tp": 8478,
+        "fp": 39706,
+        "fn": 39098
+      },
+      "taxonomy_bucket_pct": {
+        "a_exact_gold": 17.6,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.78,
+        "d_other_occupation_esco": 81.63,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "taxonomy_buckets": {
+        "a_exact_gold": 8478,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 375,
+        "d_other_occupation_esco": 39331,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "pred_path": "/home/aphelionx1/SKILL-Bridge/phase1e-null-knn/baselines/soft_knn_k5_preds.jsonl"
+    },
+    "k10": {
+      "k": 10,
+      "n_scored": 1287,
+      "length_policy": "Per-row N = |LM predicted skill set| on that test row (rp=1.12); fallback median=35 if empty pred.",
+      "median_lm_set_size": 35,
+      "exact_f1": {
+        "precision": 0.194338,
+        "recall": 0.196822,
+        "f1": 0.195572,
+        "tp": 9364,
+        "fp": 38820,
+        "fn": 38212
+      },
+      "taxonomy_bucket_pct": {
+        "a_exact_gold": 19.43,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.88,
+        "d_other_occupation_esco": 79.68,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "taxonomy_buckets": {
+        "a_exact_gold": 9364,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 425,
+        "d_other_occupation_esco": 38395,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "pred_path": "/home/aphelionx1/SKILL-Bridge/phase1e-null-knn/baselines/soft_knn_k10_preds.jsonl"
+    },
+    "k20": {
+      "k": 20,
+      "n_scored": 1287,
+      "length_policy": "Per-row N = |LM predicted skill set| on that test row (rp=1.12); fallback median=35 if empty pred.",
+      "median_lm_set_size": 35,
+      "exact_f1": {
+        "precision": 0.197721,
+        "recall": 0.200248,
+        "f1": 0.198977,
+        "tp": 9527,
+        "fp": 38657,
+        "fn": 38049
+      },
+      "taxonomy_bucket_pct": {
+        "a_exact_gold": 19.77,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.92,
+        "d_other_occupation_esco": 79.31,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "taxonomy_buckets": {
+        "a_exact_gold": 9527,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 443,
+        "d_other_occupation_esco": 38214,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "pred_path": "/home/aphelionx1/SKILL-Bridge/phase1e-null-knn/baselines/soft_knn_k20_preds.jsonl"
+    }
+  }
+}

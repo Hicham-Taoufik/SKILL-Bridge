@@ -1,0 +1,36 @@
+{
+  "lm_phase1b_test": {
+    "n_d_tokens": 24814,
+    "isco_distance_pct": {
+      "same_minor": 60.1,
+      "same_major": 28.38,
+      "unrelated": 10.82,
+      "unknown": 0.7
+    },
+    "isco_distance_counts": {
+      "same_minor": 14914,
+      "same_major": 7042,
+      "unrelated": 2684,
+      "unknown": 174
+    },
+    "in_1nn_train_concept_gold_pct": 10.32,
+    "in_1nn_train_concept_gold_n": 2561
+  },
+  "knn1": {
+    "n_d_tokens": 39019,
+    "isco_distance_pct": {
+      "same_minor": 37.14,
+      "same_major": 37.44,
+      "unrelated": 25.42,
+      "unknown": 0.0
+    },
+    "isco_distance_counts": {
+      "same_minor": 14490,
+      "same_major": 14609,
+      "unrelated": 9920,
+      "unknown": 0
+    },
+    "in_1nn_train_concept_gold_pct": 100.0,
+    "in_1nn_train_concept_gold_n": 39019
+  }
+}

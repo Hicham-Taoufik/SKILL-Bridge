@@ -1,0 +1,242 @@
+{
+  "name": "phase1b_rp112",
+  "n_rows_nonempty": 1287,
+  "pred_label_buckets": {
+    "e_not_esco": 4147,
+    "c_other_occupation_esco": 24850,
+    "a_gold": 13834,
+    "b_same_occupation_esco": 719,
+    "d_near_miss": 469
+  },
+  "pred_label_bucket_pct": {
+    "e_not_esco": 9.42,
+    "c_other_occupation_esco": 56.45,
+    "a_gold": 31.43,
+    "b_same_occupation_esco": 1.63,
+    "d_near_miss": 1.07
+  },
+  "missed_gold_buckets": {
+    "missed_gold_in_occ_set": 33740,
+    "missed_gold_near_pred": 117,
+    "missed_gold_not_in_esco_en": 2
+  },
+  "examples": {
+    "a_gold": [
+      {
+        "row_id": 0,
+        "label": "handle mail",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "use different communication channels",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "create cooperation modalities",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "types of insurance",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "plan health and safety procedures",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "obtain financial information",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "principles of insurance",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "accounting techniques",
+        "side": "pred"
+      }
+    ],
+    "b_same_occupation_esco": [
+      {
+        "row_id": 5,
+        "label": "manage contracts",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "implement ict security policies",
+        "side": "pred"
+      },
+      {
+        "row_id": 17,
+        "label": "operate radar equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 30,
+        "label": "assist students with equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 30,
+        "label": "apply research ethics and scientific integrity principles in research activities",
+        "side": "pred"
+      },
+      {
+        "row_id": 30,
+        "label": "develop learning curriculum",
+        "side": "pred"
+      },
+      {
+        "row_id": 30,
+        "label": "apply for research funding",
+        "side": "pred"
+      },
+      {
+        "row_id": 30,
+        "label": "monitor educational developments",
+        "side": "pred"
+      }
+    ],
+    "c_other_occupation_esco": [
+      {
+        "row_id": 0,
+        "label": "product comprehension",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "identify clients' needs",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "identify customer's needs",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "build business relationships",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "company policies",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "develop promotional tools",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "keep records on sales",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "issue sales invoices",
+        "side": "pred"
+      }
+    ],
+    "d_near_miss": [
+      {
+        "row_id": 6,
+        "label": "undertake procedures to meet requirements for flying aircraft into airports",
+        "side": "pred"
+      },
+      {
+        "row_id": 7,
+        "label": "maintain battery test equipment",
+        "side": "pred"
+      },
+      {
+        "row_id": 8,
+        "label": "advise customers on usage of products",
+        "side": "pred"
+      },
+      {
+        "row_id": 9,
+        "label": "follow ethical code of conduct in air transport services",
+        "side": "pred"
+      },
+      {
+        "row_id": 11,
+        "label": "use an application-specific interface controller",
+        "side": "pred"
+      },
+      {
+        "row_id": 12,
+        "label": "plan schedules",
+        "side": "pred"
+      },
+      {
+        "row_id": 13,
+        "label": "perform water diving interventions",
+        "side": "pred"
+      },
+      {
+        "row_id": 13,
+        "label": "use safety equipment in a construction zone",
+        "side": "pred"
+      }
+    ],
+    "e_not_esco": [
+      {
+        "row_id": 0,
+        "label": "post office procedures",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "distribute letters",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "advise on gifts",
+        "side": "pred"
+      },
+      {
+        "row_id": 0,
+        "label": "ensure proper document handling",
+        "side": "pred"
+      },
+      {
+        "row_id": 1,
+        "label": "negotiate with policyholders",
+        "side": "pred"
+      },
+      {
+        "row_id": 5,
+        "label": "send invoices to customers",
+        "side": "pred"
+      },
+      {
+        "row_id": 5,
+        "label": "process orders from customers",
+        "side": "pred"
+      },
+      {
+        "row_id": 5,
+        "label": "sell products to customers",
+        "side": "pred"
+      }
+    ]
+  },
+  "definitions": {
+    "a_gold": "exact normalized match to gold essential∪optional",
+    "b_same_occupation_esco": "EN ESCO preferred label in gold occupation skill set, not in gold row (cap/bucket)",
+    "c_other_occupation_esco": "valid ESCO skill label not in this occupation set",
+    "d_near_miss": "near-string of a gold/occ/ESCO label",
+    "e_not_esco": "not found as ESCO skill preferred/alt label"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "run_name": "skill-bridge-phase1b-concept-disjoint",
+  "train_jsonl": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_train.jsonl",
+  "ckpt_dir": "/home/aphelionx1/finetune/checkpoints/skill_bridge_phase1b_concept_disjoint",
+  "base_model": "Qwen/Qwen3.5-4B",
+  "per_device_train_batch_size": 2,
+  "gradient_accumulation_steps": 8,
+  "n_gpu": 1,
+  "effective_batch": 16,
+  "seq_length": 6144,
+  "lr": 0.0001,
+  "max_epochs": 2,
+  "lora_r": 64,
+  "lora_alpha": 128,
+  "seed_split": 42
+}

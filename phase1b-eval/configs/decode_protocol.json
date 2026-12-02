@@ -1,0 +1,13 @@
+{
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 1536,
+  "repetition_penalty_primary": 1.12,
+  "repetition_penalty_ablation": 1.0,
+  "enable_thinking": false,
+  "json_prefix": true,
+  "split": "ucb_profiles_v2_concept_disjoint_test.jsonl",
+  "n": 1400,
+  "f1": "exact match after normalize; combined essential ∪ optional; primary excludes EMPTY_OR_UNMATCHED",
+  "bootstrap": "row + concept-cluster; B=1000; seed=42"
+}

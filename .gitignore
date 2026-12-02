@@ -39,3 +39,28 @@ models/
 !phase1-eval/data/
 !phase1-eval/data/*.jsonl
 !phase1-eval/predictions/*.jsonl
+
+# Concept-disjoint Phase 1b–1f Squib artifacts (locks, preds, reports)
+!phase1b-eval/
+!phase1b-eval/**/
+!phase1b-eval/data/*.jsonl
+!phase1b-eval/predictions/*.jsonl
+!phase1c-controls/
+!phase1c-controls/**/
+!phase1c-controls/data/*.jsonl
+!phase1c-controls/predictions/*.jsonl
+!phase1c-controls/baselines/*.jsonl
+!phase1d-taxonomy/
+!phase1d-taxonomy/**/
+!phase1d-taxonomy/data/**
+!phase1e-null-knn/
+!phase1e-null-knn/**/
+!phase1e-null-knn/baselines/*.jsonl
+!phase1f-locality/
+!phase1f-locality/**/
+
+# Keep local embedding caches / PIDs out of git
+phase1e-null-knn/cache/
+*.npy
+*.pid
+**/__pycache__/

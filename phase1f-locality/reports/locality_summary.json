@@ -1,0 +1,103 @@
+{
+  "name": "PHASE1F_LOCALITY",
+  "locked_at_utc": "2026-12-01T21:32:32.514744+00:00",
+  "status": "LOCKED_PHASE1F_ONLY \u2014 no train/decode",
+  "lm_test_ref_phase1e": {
+    "same_minor": 60.1,
+    "same_major": 28.38,
+    "unrelated": 10.82,
+    "unknown": 0.7,
+    "n_d": 24814,
+    "null_same_minor": 18.71
+  },
+  "soft_knn_k20_bucket_d_isco": {
+    "meta": {
+      "name": "soft_knn_k20",
+      "n_rows": 1287,
+      "n_d_tokens": 38214,
+      "n_unmapped": 0,
+      "pct_d_with_gt10_witnesses": 94.18,
+      "witness_count_mean": 96.65,
+      "witness_count_median": 67,
+      "multi_witness_rule": "Closest ISCO among all witnessing occupations vs the fixed query occupation (same_minor > same_major > unrelated; tie-break by URI)."
+    },
+    "dist": {
+      "n": 38214,
+      "counts": {
+        "same_minor": 16078,
+        "same_major": 16188,
+        "unrelated": 5948,
+        "unknown": 0
+      },
+      "pct": {
+        "same_minor": 42.07,
+        "same_major": 42.36,
+        "unrelated": 15.56,
+        "unknown": 0.0
+      }
+    },
+    "null": {
+      "same_minor_mean": 24.86,
+      "same_minor_std": 0.12,
+      "pooled_pct": {
+        "same_minor": 24.86,
+        "same_major": 48.68,
+        "unrelated": 26.46,
+        "unknown": 0.0
+      }
+    }
+  },
+  "lm_train_sample_bucket_d_isco": {
+    "meta": {
+      "name": "lm_train_sample",
+      "n_rows": 1000,
+      "n_d_tokens": 15965,
+      "n_unmapped": 108,
+      "pct_d_with_gt10_witnesses": 81.28,
+      "witness_count_mean": 59.04,
+      "witness_count_median": 30,
+      "multi_witness_rule": "Closest ISCO among all witnessing occupations vs the fixed query occupation."
+    },
+    "dist": {
+      "n": 15965,
+      "counts": {
+        "same_minor": 10128,
+        "same_major": 4082,
+        "unrelated": 1647,
+        "unknown": 108
+      },
+      "pct": {
+        "same_minor": 63.44,
+        "same_major": 25.57,
+        "unrelated": 10.32,
+        "unknown": 0.68
+      }
+    }
+  },
+  "fingerprint_denom": {
+    "n_test": 990,
+    "fingerprint_all_including_empty": {
+      "n": 938,
+      "N": 990,
+      "pct": 94.75,
+      "definition": "938/990: test rows whose skill-set fingerprint (frozenset of normalized essential\u222aoptional, including the empty set) exactly matches \u22651 train row \u2014 i.e. all-row overlap including empty\u2194empty."
+    },
+    "fingerprint_nonempty_over_all_test": {
+      "n": 890,
+      "N": 990,
+      "pct": 89.9,
+      "definition": "890/990: nonempty-matching fingerprint among all 990 test rows (empty\u2194empty matches excluded from the numerator only; denominator stays 990)."
+    },
+    "fingerprint_nonempty_over_nonempty_gold": {
+      "n": 890,
+      "N": 942,
+      "pct": 94.48,
+      "definition": "890/942: same nonempty matches but denominator = nonempty-gold test rows only (not the Phase-1 leakage headline figure)."
+    },
+    "empty_empty_overlaps": 48,
+    "sentence_938": "`938/990` is the all-row fingerprint overlap including empty\u2194empty matches (938/990 recomputed).",
+    "sentence_890": "`890/990` is the count of nonempty fingerprint matches over all 990 test rows (empty\u2194empty excluded from the numerator; not restricted to nonempty-gold denom)."
+  },
+  "story_flag": "HELD_OUT_WEAK",
+  "story_why": "LM test same-minor=60.10%; soft kNN-20=42.07%; LM train sample=63.44%; soft kNN lower but train\u2248test locality"
+}

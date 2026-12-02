@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "n_requested": 1000,
+  "n_written": 1000,
+  "exclude": "EMPTY_OR_UNMATCHED",
+  "source_train": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_train.jsonl",
+  "strata_counts": {
+    "ar|degree": 54,
+    "ar|job_title": 125,
+    "ar|module": 34,
+    "ar|target_occupation": 124,
+    "en|degree": 50,
+    "en|job_title": 122,
+    "en|module": 37,
+    "en|target_occupation": 121,
+    "fr|degree": 53,
+    "fr|job_title": 121,
+    "fr|module": 35,
+    "fr|target_occupation": 124
+  },
+  "command": "sample_train_rows.py --n 1000 --seed 42"
+}

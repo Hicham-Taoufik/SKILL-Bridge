@@ -1,0 +1,38 @@
+{
+  "source_pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/phase1b_rp112.jsonl",
+  "n_rows_nonempty": 1287,
+  "locked_exact_micro_f1_reference": 0.302,
+  "exact_micro_f1_recomputed": 0.302069,
+  "soft_alt_edit_micro_f1": 0.304595,
+  "soft_note": "TP if pred matches gold exactly OR via EN altLabel OR edit distance ≤2; does NOT replace locked exact F1",
+  "field_swap_rows": 872,
+  "pred_label_buckets": {
+    "b_field_swap": 2864,
+    "d_other_occupation_esco": 24681,
+    "f_not_esco": 4590,
+    "a_exact_gold": 13536,
+    "c_same_occupation_capped": 1017,
+    "e_alt_or_edit_near": 195
+  },
+  "pred_label_bucket_pct": {
+    "b_field_swap": 6.11,
+    "d_other_occupation_esco": 52.64,
+    "f_not_esco": 9.79,
+    "a_exact_gold": 28.87,
+    "c_same_occupation_capped": 2.17,
+    "e_alt_or_edit_near": 0.42
+  },
+  "missed_gold_buckets": {
+    "missed_in_same_occ_set": 33231,
+    "missed_other": 511,
+    "missed_soft_near_pred": 133
+  },
+  "definitions": {
+    "a_exact_gold": "normalized exact match to gold essential∪optional",
+    "b_field_swap": "gold label present but essential↔optional swapped in pred fields",
+    "c_same_occupation_capped": "EN preferred label in occupation's full ESCO skill set, not in gold row",
+    "d_other_occupation_esco": "valid ESCO skill label (pref/alt) outside this occupation set",
+    "e_alt_or_edit_near": "altLabel of gold/same-occ OR edit distance ≤2 / close substring",
+    "f_not_esco": "not in ESCO EN preferred/alt inventory"
+  }
+}

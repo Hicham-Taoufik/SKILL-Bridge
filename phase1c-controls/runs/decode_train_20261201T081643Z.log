@@ -1,0 +1,113 @@
+Decode n=1000 rp=1.12 adapter=/home/aphelionx1/finetune/checkpoints/skill_bridge_phase1b_concept_disjoint merged=None
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/home/aphelionx1/venv-vllm-cu130/lib/python3.12/site-packages/torch/cuda/__init__.py:435: UserWarning: 
+    Found GPU0 NVIDIA GB10 which is of cuda capability 12.1.
+    Minimum and Maximum cuda capability supported by this version of PyTorch is
+    (8.0) - (12.0)
+    
+  queued_call()
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 70492.50it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:   0%|          | 1/426 [00:06<45:38,  6.44s/it]Loading weights:   2%|▏         | 8/426 [00:06<04:18,  1.61it/s]Loading weights:   2%|▏         | 10/426 [00:06<03:13,  2.14it/s]Loading weights:   3%|▎         | 12/426 [00:07<02:39,  2.60it/s]Loading weights:   3%|▎         | 14/426 [00:07<02:21,  2.91it/s]Loading weights:   5%|▌         | 22/426 [00:07<00:59,  6.79it/s]Loading weights:   6%|▌         | 24/426 [00:07<00:52,  7.67it/s]Loading weights:   6%|▌         | 26/426 [00:08<00:55,  7.22it/s]Loading weights:   7%|▋         | 28/426 [00:08<01:04,  6.19it/s]Loading weights:   8%|▊         | 36/426 [00:08<00:33, 11.66it/s]Loading weights:   9%|▉         | 38/426 [00:09<00:31, 12.44it/s]Loading weights:   9%|▉         | 40/426 [00:09<00:37, 10.16it/s]Loading weights:  10%|▉         | 42/426 [00:09<00:49,  7.77it/s]Loading weights:  11%|█         | 45/426 [00:10<00:43,  8.79it/s]Loading weights:  11%|█         | 47/426 [00:10<00:55,  6.87it/s]Loading weights:  12%|█▏        | 51/426 [00:10<00:37,  9.88it/s]Loading weights:  12%|█▏        | 53/426 [00:11<00:38,  9.78it/s]Loading weights:  14%|█▍        | 61/426 [00:11<00:22, 16.08it/s]Loading weights:  15%|█▍        | 63/426 [00:11<00:21, 16.52it/s]Loading weights:  15%|█▌        | 65/426 [00:11<00:29, 12.09it/s]Loading weights:  16%|█▌        | 67/426 [00:12<00:41,  8.61it/s]Loading weights:  18%|█▊        | 75/426 [00:12<00:23, 14.92it/s]Loading weights:  18%|█▊        | 77/426 [00:12<00:22, 15.46it/s]Loading weights:  19%|█▊        | 79/426 [00:12<00:29, 11.73it/s]Loading weights:  19%|█▉        | 81/426 [00:13<00:40,  8.47it/s]Loading weights:  21%|██        | 89/426 [00:13<00:22, 14.78it/s]Loading weights:  21%|██▏       | 91/426 [00:13<00:21, 15.29it/s]Loading weights:  22%|██▏       | 93/426 [00:14<00:28, 11.67it/s]Loading weights:  22%|██▏       | 95/426 [00:14<00:39,  8.46it/s]Loading weights:  23%|██▎       | 98/426 [00:14<00:34,  9.44it/s]Loading weights:  23%|██▎       | 100/426 [00:15<00:44,  7.31it/s]Loading weights:  24%|██▍       | 104/426 [00:15<00:30, 10.42it/s]Loading weights:  25%|██▍       | 106/426 [00:15<00:31, 10.23it/s]Loading weights:  28%|██▊       | 118/426 [00:15<00:15, 19.92it/s]Loading weights:  28%|██▊       | 121/426 [00:16<00:21, 14.09it/s]Loading weights:  30%|███       | 128/426 [00:16<00:16, 18.08it/s]Loading weights:  31%|███       | 131/426 [00:16<00:17, 17.03it/s]Loading weights:  31%|███       | 133/426 [00:17<00:29,  9.84it/s]Loading weights:  32%|███▏      | 135/426 [00:17<00:31,  9.35it/s]Loading weights:  34%|███▍      | 146/426 [00:18<00:17, 16.43it/s]Loading weights:  35%|███▍      | 148/426 [00:18<00:24, 11.38it/s]Loading weights:  35%|███▌      | 151/426 [00:18<00:24, 11.36it/s]Loading weights:  36%|███▌      | 153/426 [00:19<00:32,  8.41it/s]Loading weights:  37%|███▋      | 157/426 [00:19<00:24, 10.85it/s]Loading weights:  37%|███▋      | 159/426 [00:19<00:25, 10.31it/s]Loading weights:  39%|███▉      | 167/426 [00:19<00:16, 15.73it/s]Loading weights:  40%|███▉      | 169/426 [00:20<00:16, 15.91it/s]Loading weights:  40%|████      | 171/426 [00:20<00:22, 11.56it/s]Loading weights:  41%|████      | 173/426 [00:21<00:31,  8.10it/s]Loading weights:  43%|████▎     | 182/426 [00:21<00:14, 16.29it/s]Loading weights:  43%|████▎     | 185/426 [00:21<00:16, 14.82it/s]Loading weights:  44%|████▍     | 188/426 [00:21<00:22, 10.69it/s]Loading weights:  46%|████▌     | 195/426 [00:22<00:15, 14.84it/s]Loading weights:  46%|████▋     | 198/426 [00:22<00:15, 14.32it/s]Loading weights:  47%|████▋     | 200/426 [00:22<00:23,  9.74it/s]Loading weights:  47%|████▋     | 202/426 [00:23<00:24,  9.21it/s]Loading weights:  48%|████▊     | 204/426 [00:23<00:24,  9.03it/s]Loading weights:  48%|████▊     | 206/426 [00:23<00:31,  7.03it/s]Loading weights:  49%|████▉     | 210/426 [00:24<00:21, 10.07it/s]Loading weights:  50%|████▉     | 212/426 [00:24<00:21,  9.78it/s]Loading weights:  52%|█████▏    | 220/426 [00:24<00:13, 15.23it/s]Loading weights:  52%|█████▏    | 222/426 [00:24<00:13, 15.49it/s]Loading weights:  53%|█████▎    | 224/426 [00:25<00:19, 10.52it/s]Loading weights:  53%|█████▎    | 226/426 [00:25<00:27,  7.19it/s]Loading weights:  55%|█████▍    | 234/426 [00:26<00:15, 12.15it/s]Loading weights:  55%|█████▌    | 236/426 [00:26<00:15, 12.40it/s]Loading weights:  56%|█████▌    | 238/426 [00:26<00:20,  9.40it/s]Loading weights:  56%|█████▋    | 240/426 [00:27<00:27,  6.69it/s]Loading weights:  58%|█████▊    | 248/426 [00:27<00:15, 11.60it/s]Loading weights:  59%|█████▊    | 250/426 [00:27<00:14, 12.05it/s]Loading weights:  59%|█████▉    | 252/426 [00:28<00:18,  9.18it/s]Loading weights:  60%|█████▉    | 254/426 [00:28<00:25,  6.73it/s]Loading weights:  60%|██████    | 257/426 [00:28<00:22,  7.60it/s]Loading weights:  61%|██████    | 258/426 [00:29<00:25,  6.57it/s]Loading weights:  61%|██████    | 259/426 [00:29<00:29,  5.74it/s]Loading weights:  62%|██████▏   | 263/426 [00:29<00:18,  8.94it/s]Loading weights:  62%|██████▏   | 265/426 [00:29<00:18,  8.58it/s]Loading weights:  64%|██████▍   | 273/426 [00:30<00:10, 14.24it/s]Loading weights:  65%|██████▍   | 275/426 [00:30<00:10, 14.33it/s]Loading weights:  65%|██████▌   | 277/426 [00:30<00:14, 10.13it/s]Loading weights:  65%|██████▌   | 279/426 [00:31<00:20,  7.03it/s]Loading weights:  67%|██████▋   | 287/426 [00:31<00:11, 12.02it/s]Loading weights:  68%|██████▊   | 289/426 [00:31<00:11, 12.44it/s]Loading weights:  68%|██████▊   | 291/426 [00:32<00:14,  9.44it/s]Loading weights:  69%|██████▉   | 293/426 [00:32<00:19,  6.87it/s]Loading weights:  72%|███████▏  | 305/426 [00:33<00:08, 14.41it/s]Loading weights:  72%|███████▏  | 307/426 [00:33<00:11,  9.96it/s]Loading weights:  73%|███████▎  | 310/426 [00:34<00:11,  9.94it/s]Loading weights:  73%|███████▎  | 312/426 [00:34<00:15,  7.44it/s]Loading weights:  74%|███████▍  | 316/426 [00:34<00:11,  9.63it/s]Loading weights:  75%|███████▍  | 318/426 [00:35<00:11,  9.24it/s]Loading weights:  77%|███████▋  | 326/426 [00:35<00:06, 14.80it/s]Loading weights:  77%|███████▋  | 328/426 [00:35<00:06, 15.26it/s]Loading weights:  77%|███████▋  | 330/426 [00:35<00:08, 11.77it/s]Loading weights:  78%|███████▊  | 332/426 [00:36<00:10,  8.56it/s]Loading weights:  80%|███████▉  | 340/426 [00:36<00:05, 14.74it/s]Loading weights:  80%|████████  | 342/426 [00:36<00:05, 15.27it/s]Loading weights:  81%|████████  | 344/426 [00:36<00:07, 11.60it/s]Loading weights:  81%|████████  | 346/426 [00:37<00:09,  8.44it/s]Loading weights:  83%|████████▎ | 354/426 [00:37<00:04, 14.63it/s]Loading weights:  84%|████████▎ | 356/426 [00:37<00:04, 15.16it/s]Loading weights:  84%|████████▍ | 358/426 [00:38<00:05, 11.62it/s]Loading weights:  85%|████████▍ | 360/426 [00:38<00:07,  8.44it/s]Loading weights:  85%|████████▌ | 363/426 [00:38<00:06,  9.42it/s]Loading weights:  86%|████████▌ | 365/426 [00:39<00:08,  7.33it/s]Loading weights:  87%|████████▋ | 369/426 [00:39<00:05, 10.50it/s]Loading weights:  87%|████████▋ | 371/426 [00:39<00:05, 10.25it/s]Loading weights:  89%|████████▉ | 379/426 [00:39<00:02, 16.64it/s]Loading weights:  89%|████████▉ | 381/426 [00:40<00:02, 16.97it/s]Loading weights:  90%|████████▉ | 383/426 [00:40<00:03, 12.37it/s]Loading weights:  90%|█████████ | 385/426 [00:40<00:04,  8.70it/s]Loading weights:  92%|█████████▏| 393/426 [00:41<00:02, 15.06it/s]Loading weights:  93%|█████████▎| 395/426 [00:41<00:01, 15.59it/s]Loading weights:  93%|█████████▎| 397/426 [00:41<00:02, 11.80it/s]Loading weights:  94%|█████████▎| 399/426 [00:41<00:03,  8.51it/s]Loading weights:  96%|█████████▌| 407/426 [00:42<00:01, 14.77it/s]Loading weights:  96%|█████████▌| 409/426 [00:42<00:01, 15.29it/s]Loading weights:  96%|█████████▋| 411/426 [00:42<00:01, 11.59it/s]Loading weights:  97%|█████████▋| 413/426 [00:43<00:01,  8.39it/s]Loading weights:  98%|█████████▊| 416/426 [00:43<00:01,  9.10it/s]Loading weights:  98%|█████████▊| 418/426 [00:43<00:01,  6.95it/s]Loading weights:  99%|█████████▉| 422/426 [00:44<00:00,  9.98it/s]Loading weights: 100%|█████████▉| 424/426 [00:44<00:00,  9.83it/s]Loading weights: 100%|██████████| 426/426 [00:44<00:00,  9.62it/s]
+[1/1000] schema_ok=True elapsed_s=13.0
+[10/1000] schema_ok=True elapsed_s=112.6
+[20/1000] schema_ok=True elapsed_s=212.0
+[30/1000] schema_ok=True elapsed_s=327.3
+[40/1000] schema_ok=True elapsed_s=423.8
+[50/1000] schema_ok=True elapsed_s=523.0
+[60/1000] schema_ok=True elapsed_s=620.7
+[70/1000] schema_ok=True elapsed_s=738.6
+[80/1000] schema_ok=False elapsed_s=848.5
+[90/1000] schema_ok=True elapsed_s=971.5
+[100/1000] schema_ok=True elapsed_s=1081.2
+[110/1000] schema_ok=True elapsed_s=1184.9
+[120/1000] schema_ok=True elapsed_s=1296.8
+[130/1000] schema_ok=True elapsed_s=1410.7
+[140/1000] schema_ok=True elapsed_s=1522.1
+[150/1000] schema_ok=True elapsed_s=1650.0
+[160/1000] schema_ok=True elapsed_s=1763.6
+[170/1000] schema_ok=True elapsed_s=1877.1
+[180/1000] schema_ok=True elapsed_s=1990.6
+[190/1000] schema_ok=True elapsed_s=2100.6
+[200/1000] schema_ok=True elapsed_s=2216.5
+[210/1000] schema_ok=True elapsed_s=2337.3
+[220/1000] schema_ok=True elapsed_s=2447.9
+[230/1000] schema_ok=True elapsed_s=2559.9
+[240/1000] schema_ok=True elapsed_s=2668.4
+[250/1000] schema_ok=True elapsed_s=2778.1
+[260/1000] schema_ok=False elapsed_s=2888.3
+[270/1000] schema_ok=True elapsed_s=2990.7
+[280/1000] schema_ok=True elapsed_s=3108.3
+[290/1000] schema_ok=True elapsed_s=3206.3
+[300/1000] schema_ok=True elapsed_s=3324.2
+[310/1000] schema_ok=True elapsed_s=3428.3
+[320/1000] schema_ok=True elapsed_s=3545.8
+[330/1000] schema_ok=True elapsed_s=3666.3
+[340/1000] schema_ok=True elapsed_s=3778.6
+[350/1000] schema_ok=True elapsed_s=3905.1
+[360/1000] schema_ok=True elapsed_s=4021.4
+[370/1000] schema_ok=True elapsed_s=4134.5
+[380/1000] schema_ok=True elapsed_s=4263.6
+[390/1000] schema_ok=True elapsed_s=4384.3
+[400/1000] schema_ok=False elapsed_s=4494.2
+[410/1000] schema_ok=True elapsed_s=4617.7
+[420/1000] schema_ok=False elapsed_s=4726.8
+[430/1000] schema_ok=True elapsed_s=4812.2
+[440/1000] schema_ok=True elapsed_s=4910.0
+[450/1000] schema_ok=True elapsed_s=5017.8
+[460/1000] schema_ok=True elapsed_s=5114.1
+[470/1000] schema_ok=True elapsed_s=5225.2
+[480/1000] schema_ok=True elapsed_s=5325.3
+[490/1000] schema_ok=True elapsed_s=5426.8
+[500/1000] schema_ok=True elapsed_s=5524.9
+[510/1000] schema_ok=True elapsed_s=5624.2
+[520/1000] schema_ok=False elapsed_s=5737.1
+[530/1000] schema_ok=False elapsed_s=5834.6
+[540/1000] schema_ok=False elapsed_s=5932.9
+[550/1000] schema_ok=True elapsed_s=6051.2
+[560/1000] schema_ok=True elapsed_s=6160.5
+[570/1000] schema_ok=True elapsed_s=6249.1
+[580/1000] schema_ok=True elapsed_s=6357.5
+[590/1000] schema_ok=True elapsed_s=6479.7
+[600/1000] schema_ok=False elapsed_s=6588.8
+[610/1000] schema_ok=True elapsed_s=6688.1
+[620/1000] schema_ok=True elapsed_s=6783.3
+[630/1000] schema_ok=True elapsed_s=6898.6
+[640/1000] schema_ok=True elapsed_s=6999.9
+[650/1000] schema_ok=True elapsed_s=7102.1
+[660/1000] schema_ok=True elapsed_s=7182.9
+[670/1000] schema_ok=False elapsed_s=7285.5
+[680/1000] schema_ok=True elapsed_s=7394.1
+[690/1000] schema_ok=True elapsed_s=7510.5
+[700/1000] schema_ok=True elapsed_s=7623.7
+[710/1000] schema_ok=False elapsed_s=7731.3
+[720/1000] schema_ok=True elapsed_s=7836.8
+[730/1000] schema_ok=True elapsed_s=7962.6
+[740/1000] schema_ok=True elapsed_s=8057.8
+[750/1000] schema_ok=True elapsed_s=8167.9
+[760/1000] schema_ok=True elapsed_s=8292.8
+[770/1000] schema_ok=True elapsed_s=8401.9
+[780/1000] schema_ok=True elapsed_s=8515.2
+[790/1000] schema_ok=True elapsed_s=8635.7
+[800/1000] schema_ok=False elapsed_s=8750.8
+[810/1000] schema_ok=True elapsed_s=8870.4
+[820/1000] schema_ok=True elapsed_s=8970.5
+[830/1000] schema_ok=True elapsed_s=9065.5
+[840/1000] schema_ok=True elapsed_s=9172.9
+[850/1000] schema_ok=True elapsed_s=9283.8
+[860/1000] schema_ok=False elapsed_s=9370.2
+[870/1000] schema_ok=False elapsed_s=9477.0
+[880/1000] schema_ok=True elapsed_s=9582.7
+[890/1000] schema_ok=True elapsed_s=9698.3
+[900/1000] schema_ok=True elapsed_s=9806.8
+[910/1000] schema_ok=True elapsed_s=9930.5
+[920/1000] schema_ok=True elapsed_s=10035.6
+[930/1000] schema_ok=True elapsed_s=10146.4
+[940/1000] schema_ok=True elapsed_s=10240.9
+[950/1000] schema_ok=True elapsed_s=10340.9
+[960/1000] schema_ok=True elapsed_s=10433.9
+[970/1000] schema_ok=True elapsed_s=10554.6
+[980/1000] schema_ok=False elapsed_s=10689.3
+[990/1000] schema_ok=True elapsed_s=10797.5
+[1000/1000] schema_ok=True elapsed_s=10917.4
+Wrote /home/aphelionx1/SKILL-Bridge/phase1c-controls/predictions/train_sample_rp112.jsonl

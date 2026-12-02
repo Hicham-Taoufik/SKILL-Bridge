@@ -9,6 +9,24 @@ pinned: false
 
 Gradio Space for multilingual ESCO v1.2.1 skill profiling.
 
+## Computational Linguistics Squib — evaluation artifacts
+
+Public concept-disjoint Phase 1 materials (no login required):
+
+| Path | Role |
+|------|------|
+| [`phase1-eval/`](./phase1-eval/) | Frozen synthetic-990 text-hash split (Zenodo companion) |
+| [`phase1b-eval/`](./phase1b-eval/) | Concept-disjoint re-eval (locks, predictions, reports) |
+| [`phase1c-controls/`](./phase1c-controls/) | Tier-1 controls (train-row, kNN, zero-shot, taxonomy) |
+| [`phase1d-taxonomy/`](./phase1d-taxonomy/) | Error-taxonomy reference points |
+| [`phase1e-null-knn/`](./phase1e-null-knn/) | ISCO null + soft kNN scorers / predictions |
+| [`phase1f-locality/`](./phase1f-locality/) | Locality-rate summaries |
+
+**OJS cover-letter line (paste as-is):**  
+Concept-disjoint materials: https://github.com/Hicham-Taoufik/SKILL-Bridge (`phase1b-eval` … `phase1f-locality`)
+
+Do **not** add “contact author if private” — this repository is public.
+
 ## What Hugging Face pieces mean
 
 - Models: where the trained weights live. This app downloads `hicham-taoufik/SKILL-Bridge`.

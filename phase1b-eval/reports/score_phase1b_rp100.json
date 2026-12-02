@@ -1,0 +1,79 @@
+{
+  "name": "phase1b_rp100",
+  "pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/phase1b_rp100.jsonl",
+  "gold": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_test.jsonl",
+  "note": "Primary metrics exclude EMPTY_OR_UNMATCHED; schema_pct is over all test rows.",
+  "primary_nonempty_concepts": {
+    "n_scored": 1287,
+    "n_all_rows": 1400,
+    "exclude_empty": true,
+    "schema_pct_all_rows": 88.0,
+    "micro_f1": 0.310848,
+    "precision": 0.317647,
+    "recall": 0.304334,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.310877,
+      "std": 0.007039,
+      "ci95": [
+        0.296537,
+        0.324432
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.310944,
+      "std": 0.010661,
+      "ci95": [
+        0.290464,
+        0.331641
+      ]
+    }
+  },
+  "overall_including_empty": {
+    "n_scored": 1400,
+    "n_all_rows": 1400,
+    "exclude_empty": false,
+    "schema_pct_all_rows": 88.0,
+    "micro_f1": 0.310848,
+    "precision": 0.317647,
+    "recall": 0.304334,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.31079,
+      "std": 0.006872,
+      "ci95": [
+        0.296971,
+        0.323502
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 456,
+      "mean": 0.310393,
+      "std": 0.010669,
+      "ci95": [
+        0.289739,
+        0.332695
+      ]
+    }
+  },
+  "leakage": {
+    "n_train": 7707,
+    "n_test": 1400,
+    "exact_text_overlap": {
+      "n": 159,
+      "pct": 11.36
+    },
+    "skill_fingerprint_overlap_all": {
+      "n": 116,
+      "pct": 8.29
+    },
+    "skill_fingerprint_overlap_nonempty_concepts": {
+      "n": 3,
+      "n_nonempty": 1287,
+      "pct": 0.23
+    }
+  }
+}

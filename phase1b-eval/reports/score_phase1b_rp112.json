@@ -1,0 +1,116 @@
+{
+  "name": "phase1b_rp112",
+  "pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/phase1b_rp112.jsonl",
+  "gold": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_test.jsonl",
+  "note": "Primary metrics exclude EMPTY_OR_UNMATCHED; schema_pct is over all test rows.",
+  "primary_nonempty_concepts": {
+    "n_scored": 1287,
+    "n_all_rows": 1400,
+    "exclude_empty": true,
+    "schema_pct_all_rows": 87.86,
+    "micro_f1": 0.302069,
+    "precision": 0.314273,
+    "recall": 0.290777,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.302072,
+      "std": 0.006609,
+      "ci95": [
+        0.289024,
+        0.315168
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.302308,
+      "std": 0.010093,
+      "ci95": [
+        0.282649,
+        0.321776
+      ]
+    }
+  },
+  "overall_including_empty": {
+    "n_scored": 1400,
+    "n_all_rows": 1400,
+    "exclude_empty": false,
+    "schema_pct_all_rows": 87.86,
+    "micro_f1": 0.302069,
+    "precision": 0.314273,
+    "recall": 0.290777,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.302,
+      "std": 0.006471,
+      "ci95": [
+        0.289265,
+        0.314351
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 456,
+      "mean": 0.301743,
+      "std": 0.010084,
+      "ci95": [
+        0.28196,
+        0.321757
+      ]
+    }
+  },
+  "leakage": {
+    "n_train": 7707,
+    "n_test": 1400,
+    "exact_text_overlap": {
+      "n": 159,
+      "pct": 11.36
+    },
+    "skill_fingerprint_overlap_all": {
+      "n": 116,
+      "pct": 8.29
+    },
+    "skill_fingerprint_overlap_nonempty_concepts": {
+      "n": 3,
+      "n_nonempty": 1287,
+      "pct": 0.23
+    }
+  },
+  "r1": {
+    "label": "shared-source ontology lookup (circular vs synthetic gold)",
+    "meta": {
+      "n": 1400,
+      "matched": 1287,
+      "pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/r1_lookup_ucb_profiles_v2_concept_disjoint_test.jsonl"
+    },
+    "score_nonempty": {
+      "n_scored": 1287,
+      "n_all_rows": 1400,
+      "exclude_empty": true,
+      "schema_pct_all_rows": 100.0,
+      "micro_f1": 0.941978,
+      "precision": 0.890319,
+      "recall": 1.0,
+      "bootstrap_row": {
+        "B": 1000,
+        "mean": 0.942022,
+        "std": 0.003779,
+        "ci95": [
+          0.934522,
+          0.948852
+        ]
+      },
+      "bootstrap_cluster": {
+        "B": 1000,
+        "n_clusters": 455,
+        "mean": 0.941897,
+        "std": 0.006263,
+        "ci95": [
+          0.928796,
+          0.953614
+        ]
+      }
+    },
+    "schema_pct_note": "R1 emits schema-valid JSON by construction (100%)"
+  }
+}

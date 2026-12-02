@@ -1,0 +1,135 @@
+{
+  "name": "PHASE1D_TAXONOMY",
+  "locked_at_utc": "2026-12-01T12:52:08.590407+00:00",
+  "status": "LOCKED_PHASE1D_ONLY — does not change Phase 1 / 1b / 1c F1 numbers",
+  "phase1b_reference_unchanged": {
+    "test_rp112_micro_f1": 0.302069,
+    "fingerprint_overlap_nonempty_pct_phase1b": 0.23
+  },
+  "phase1c_reference_unchanged": {
+    "knn1_micro_f1": 0.181227,
+    "train_sample_micro_f1": 0.388298
+  },
+  "taxonomy_6x3": {
+    "systems": [
+      "lm_phase1b_test",
+      "knn1",
+      "lm_train_sample"
+    ],
+    "buckets": [
+      "a_exact_gold",
+      "b_field_swap",
+      "c_same_occupation_capped",
+      "d_other_occupation_esco",
+      "e_alt_or_edit_near",
+      "f_not_esco"
+    ],
+    "counts": {
+      "lm_phase1b_test": {
+        "a_exact_gold": 10973,
+        "b_field_swap": 2870,
+        "c_same_occupation_capped": 719,
+        "d_other_occupation_esco": 24814,
+        "e_alt_or_edit_near": 74,
+        "f_not_esco": 4590
+      },
+      "knn1": {
+        "a_exact_gold": 8668,
+        "b_field_swap": 0,
+        "c_same_occupation_capped": 396,
+        "d_other_occupation_esco": 39019,
+        "e_alt_or_edit_near": 0,
+        "f_not_esco": 0
+      },
+      "lm_train_sample": {
+        "a_exact_gold": 11369,
+        "b_field_swap": 2283,
+        "c_same_occupation_capped": 539,
+        "d_other_occupation_esco": 15965,
+        "e_alt_or_edit_near": 71,
+        "f_not_esco": 2869
+      }
+    },
+    "pct": {
+      "lm_phase1b_test": {
+        "a_exact_gold": 24.92,
+        "b_field_swap": 6.52,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 56.34,
+        "e_alt_or_edit_near": 0.17,
+        "f_not_esco": 10.42
+      },
+      "knn1": {
+        "a_exact_gold": 18.03,
+        "b_field_swap": 0.0,
+        "c_same_occupation_capped": 0.82,
+        "d_other_occupation_esco": 81.15,
+        "e_alt_or_edit_near": 0.0,
+        "f_not_esco": 0.0
+      },
+      "lm_train_sample": {
+        "a_exact_gold": 34.35,
+        "b_field_swap": 6.9,
+        "c_same_occupation_capped": 1.63,
+        "d_other_occupation_esco": 48.24,
+        "e_alt_or_edit_near": 0.21,
+        "f_not_esco": 8.67
+      }
+    },
+    "notes": {
+      "b_as_tp": true,
+      "scoring_b": "Essential∪optional exact F1 is field-agnostic: a gold label predicted in the opposite essential/optional field is still a TP (bucket b).",
+      "multiset_vs_set": "Taxonomy denominator counts every predicted essential∪optional token after normalisation (multiset). Exact F1 scorer uses sets per row (duplicates collapse)."
+    }
+  },
+  "bucket_d": {
+    "lm_phase1b_test": {
+      "n_d_tokens": 24814,
+      "isco_distance_pct": {
+        "same_minor": 60.1,
+        "same_major": 28.38,
+        "unrelated": 10.82,
+        "unknown": 0.7
+      },
+      "isco_distance_counts": {
+        "same_minor": 14914,
+        "same_major": 7042,
+        "unrelated": 2684,
+        "unknown": 174
+      },
+      "in_1nn_train_concept_gold_pct": 10.32,
+      "in_1nn_train_concept_gold_n": 2561
+    },
+    "knn1": {
+      "n_d_tokens": 39019,
+      "isco_distance_pct": {
+        "same_minor": 37.14,
+        "same_major": 37.44,
+        "unrelated": 25.42,
+        "unknown": 0.0
+      },
+      "isco_distance_counts": {
+        "same_minor": 14490,
+        "same_major": 14609,
+        "unrelated": 9920,
+        "unknown": 0
+      },
+      "in_1nn_train_concept_gold_pct": 100.0,
+      "in_1nn_train_concept_gold_n": 39019
+    }
+  },
+  "phase1_nonempty_fingerprint": {
+    "n": 890,
+    "N": 990,
+    "pct": 89.9
+  },
+  "validation_pool": {
+    "any_shared_with_phase1b_test": true,
+    "n_shared": 134,
+    "checkpoint_selected_on_val_metrics": false
+  },
+  "example": "/home/aphelionx1/SKILL-Bridge/phase1d-taxonomy/examples/phase1b_wrong_occ_example.json",
+  "story_flag": "SOFT_NN_BORROWING",
+  "story_why": "LM test (d)=56.34%; kNN (d)=81.15%; train LM (d)=48.24%; LM (d) in 1-NN gold=10.32%; LM (d) same ISCO minor=60.1%",
+  "venue_hint": "CL_SQUIB_AFTER_REFRAME"
+}

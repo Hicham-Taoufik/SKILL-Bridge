@@ -1,0 +1,38 @@
+{
+  "embedder": "intfloat/multilingual-e5-base",
+  "n_train_rows_indexed": 7341,
+  "n_train_concepts": 2578,
+  "n_test_scored": 1287,
+  "note": "Non-circular: copies gold skills from nearest TRAIN neighbour only. Not R1.",
+  "knn1": {
+    "micro_f1": 0.181227,
+    "precision": 0.180272,
+    "recall": 0.182193,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.181448,
+      "std": 0.008584,
+      "ci95": [
+        0.165322,
+        0.198801
+      ]
+    }
+  },
+  "knn_concept": {
+    "micro_f1": 0.143752,
+    "precision": 0.144929,
+    "recall": 0.142593,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.143976,
+      "std": 0.007592,
+      "ci95": [
+        0.129549,
+        0.158955
+      ]
+    }
+  },
+  "command": "knn_over_train.py --model intfloat/multilingual-e5-base --seed 42"
+}

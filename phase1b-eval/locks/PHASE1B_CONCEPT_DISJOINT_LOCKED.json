@@ -1,0 +1,138 @@
+{
+  "name": "PHASE1B_CONCEPT_DISJOINT",
+  "locked_at_utc": "2026-12-01T03:20:56.126965+00:00",
+  "status": "LOCKED_PHASE1B_ONLY \u2014 does not replace Phase 1 Zenodo numbers",
+  "split": {
+    "seed": 42,
+    "test_concept_frac": 0.15,
+    "empty_policy": "EMPTY_OR_UNMATCHED may appear in BOTH train and test (split by hash of input text at test_concept_frac). Primary Phase-1b F1 MUST exclude EMPTY_OR_UNMATCHED rows.",
+    "n_full_rows": 9107,
+    "n_concepts_train": 2578,
+    "n_concepts_test": 455,
+    "concept_leakage_nonempty": 0,
+    "train_rows": 7707,
+    "test_rows": 1400,
+    "paths": {
+      "concept_map": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/phase1b_concept_map.jsonl",
+      "train": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_train.jsonl",
+      "test": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_test.jsonl",
+      "concept_lists": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/concept_lists.json"
+    }
+  },
+  "train": {
+    "run_name": "skill-bridge-phase1b-concept-disjoint",
+    "train_jsonl": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_train.jsonl",
+    "ckpt_dir": "/home/aphelionx1/finetune/checkpoints/skill_bridge_phase1b_concept_disjoint",
+    "base_model": "Qwen/Qwen3.5-4B",
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "n_gpu": 1,
+    "effective_batch": 16,
+    "seq_length": 6144,
+    "lr": 0.0001,
+    "max_epochs": 2,
+    "lora_r": 64,
+    "lora_alpha": 128,
+    "seed_split": 42
+  },
+  "adapter_path": "/home/aphelionx1/finetune/checkpoints/skill_bridge_phase1b_concept_disjoint",
+  "decode": {
+    "temperature": 0.0,
+    "do_sample": false,
+    "max_new_tokens": 1536,
+    "enable_thinking": false,
+    "json_prefix": true,
+    "primary_repetition_penalty": 1.12,
+    "ablation_repetition_penalty": 1.0
+  },
+  "primary_rp112": {
+    "n_test_rows": 1400,
+    "n_scored_nonempty": 1287,
+    "schema_pct_all_rows": 87.86,
+    "micro_f1": 0.302069,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.302072,
+      "std": 0.006609,
+      "ci95": [
+        0.289024,
+        0.315168
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.302308,
+      "std": 0.010093,
+      "ci95": [
+        0.282649,
+        0.321776
+      ]
+    },
+    "pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/phase1b_rp112.jsonl"
+  },
+  "ablation_rp100": {
+    "n_scored_nonempty": 1287,
+    "schema_pct_all_rows": 88.0,
+    "micro_f1": 0.310848,
+    "bootstrap_row": {
+      "B": 1000,
+      "mean": 0.310877,
+      "std": 0.007039,
+      "ci95": [
+        0.296537,
+        0.324432
+      ]
+    },
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.310944,
+      "std": 0.010661,
+      "ci95": [
+        0.290464,
+        0.331641
+      ]
+    },
+    "pred": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/predictions/phase1b_rp100.jsonl"
+  },
+  "r1_shared_source": {
+    "schema_pct_note": "100% by construction",
+    "micro_f1": 0.941978,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "n_clusters": 455,
+      "mean": 0.941897,
+      "std": 0.006263,
+      "ci95": [
+        0.928796,
+        0.953614
+      ]
+    },
+    "label": "circular vs synthetic gold"
+  },
+  "leakage": {
+    "n_train": 7707,
+    "n_test": 1400,
+    "exact_text_overlap": {
+      "n": 159,
+      "pct": 11.36
+    },
+    "skill_fingerprint_overlap_all": {
+      "n": 116,
+      "pct": 8.29
+    },
+    "skill_fingerprint_overlap_nonempty_concepts": {
+      "n": 3,
+      "n_nonempty": 1287,
+      "pct": 0.23
+    }
+  },
+  "phase1_reference_only": {
+    "n": 990,
+    "schema_pct": 90.0,
+    "micro_f1": 0.324,
+    "fingerprint_overlap_pct": 94.7,
+    "note": "hash split; NOT replaced by Phase 1b"
+  }
+}

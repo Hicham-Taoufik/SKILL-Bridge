@@ -1,0 +1,17 @@
+{
+  "n_train": 7707,
+  "n_test": 1400,
+  "exact_text_overlap": {
+    "n": 159,
+    "pct": 11.36
+  },
+  "skill_fingerprint_overlap_all": {
+    "n": 116,
+    "pct": 8.29
+  },
+  "skill_fingerprint_overlap_nonempty_concepts": {
+    "n": 3,
+    "n_nonempty": 1287,
+    "pct": 0.23
+  }
+}

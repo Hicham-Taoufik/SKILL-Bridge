@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "n_d_tokens": 39019,
+    "denominator": "kNN-1 predicted skill tokens classified as bucket (d) on Phase1b nonempty test",
+    "n_unmapped": 0,
+    "pct_d_with_gt10_witnesses": 65.64,
+    "multi_witness_rule": "Closest ISCO among all witnessing occupations vs the fixed query occupation.",
+    "witness_count_mean": 43.27,
+    "witness_count_median": 19
+  },
+  "dist": {
+    "n": 39019,
+    "counts": {
+      "same_minor": 14490,
+      "same_major": 14609,
+      "unrelated": 9920,
+      "unknown": 0
+    },
+    "pct": {
+      "same_minor": 37.14,
+      "same_major": 37.44,
+      "unrelated": 25.42,
+      "unknown": 0.0
+    }
+  }
+}

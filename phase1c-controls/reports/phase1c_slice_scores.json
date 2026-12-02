@@ -1,0 +1,51 @@
+{
+  "train_sample_rp112": {
+    "n_scored": 1000,
+    "n_clusters": 877,
+    "schema_pct": 88.8,
+    "micro_f1": 0.388298,
+    "precision": 0.412442,
+    "recall": 0.366823,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "mean": 0.387807,
+      "std": 0.009009,
+      "ci95": [
+        0.370732,
+        0.405688
+      ]
+    },
+    "n_all_rows": 1000,
+    "pred": "/home/aphelionx1/SKILL-Bridge/phase1c-controls/predictions/train_sample_rp112.jsonl",
+    "gold": "/home/aphelionx1/SKILL-Bridge/phase1c-controls/data/train_sample_1000.jsonl"
+  },
+  "zeroshot_qwen35_4b_rp112": {
+    "n_scored": 1287,
+    "n_clusters": 455,
+    "schema_pct": 0.0,
+    "micro_f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "bootstrap_cluster": {
+      "B": 1000,
+      "mean": 0.0,
+      "std": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "n_all_rows": 1400,
+    "pred": "/home/aphelionx1/SKILL-Bridge/phase1c-controls/predictions/zeroshot_qwen35_4b_rp112.jsonl",
+    "gold": "/home/aphelionx1/SKILL-Bridge/phase1b-eval/data/ucb_profiles_v2_concept_disjoint_test.jsonl"
+  },
+  "phase1b_test_locked_reference": {
+    "n_scored": 1287,
+    "schema_pct": 87.86,
+    "micro_f1": 0.302069,
+    "bootstrap_cluster_ci95": [
+      0.282649,
+      0.321776
+    ]
+  }
+}
